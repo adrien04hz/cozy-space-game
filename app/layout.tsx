@@ -23,7 +23,7 @@ export default function RootLayout({
     <html
       lang="en"
     >
-      <body className="h-screen max-h-screen flex flex-col">
+      <body className={`h-screen max-h-screen flex flex-col ${plusJakarta.variable}`}>
         <AppBar/>
         <main className="flex-1">{children}</main>
         <BottomNavBar/>
