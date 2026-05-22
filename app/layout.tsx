@@ -25,7 +25,16 @@ export default function RootLayout({
     >
       <body className={`h-screen max-h-screen flex flex-col ${plusJakarta.variable}`}>
         <AppBar/>
-        <main className="flex-1">{children}</main>
+        <main className="
+          flex-1
+          flex
+          justify-center
+          items-center
+          bg-[#1b1a1a]
+          overflow-hidden
+        ">
+          {children}
+        </main>
         <BottomNavBar/>
       </body>
     </html>

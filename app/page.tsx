@@ -1,7 +1,7 @@
+import Room from "@/components/room/Room";
+
 export default function Home() {
   return (
-    <div>
-      No hay nadota
-    </div>
+    <Room/>
   );
 }

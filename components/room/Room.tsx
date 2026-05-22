@@ -13,7 +13,7 @@ export default function Room() {
                     alt="Room"
                     width={500}
                     height={500}
-                    className="w-95 md:w-125 h-auto"
+                    className="w-100 md:w-125 h-auto"
                     priority
                 />
             </div>

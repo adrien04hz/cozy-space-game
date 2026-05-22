@@ -1,24 +1,25 @@
 type TileProps = {
-    x: number;
-    y: number;
+  x: number;
+  y: number;
 };
 
-export default function Tile({ x, y } : TileProps) {
-    return (
-        <div className="
-            absolute 
-            w-16 
-            h-16 
-            border 
-            border-white/20
-            hover:bg-white/10 
-            transition"
-
-            style={{
-                left: x,
-                top: y,
-                transform: "rotate(45deg) scaleY(0.5)",
-            }}
-        />
-    );
+export default function Tile({ x, y }: TileProps) {
+  return (
+    <svg
+      className="absolute overflow-visible"
+      style={{
+        left: x,
+        top: y,
+      }}
+      width="64"
+      height="32"
+    >
+      <polygon
+        points="32,0 64,16 32,32 0,16"
+        fill="transparent"
+        stroke="white"
+        strokeOpacity="0.3"
+      />
+    </svg>
+  );
 }
