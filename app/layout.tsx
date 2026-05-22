@@ -1,7 +1,13 @@
-import type { Metadata } from "next";
-import "./globals.css";
 import BottomNavBar from "@/components/navbar/BottomNavbar";
 import AppBar from "@/components/appbar/AppBar";
+import localFont from "next/font/local";
+import type { Metadata } from "next";
+import "./globals.css";
+
+const plusJakarta = localFont({
+  src: './fonts/PlusJakartaSans-VariableFont_wght.ttf',
+  variable: "--font-plus-jakarta",
+});
 
 export const metadata: Metadata = {
   title: "Create Next App",
