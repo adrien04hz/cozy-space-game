@@ -11,9 +11,9 @@ export default function Room() {
                 <Image
                     src="/assets/rooms/Cuarto_8.png"
                     alt="Room"
-                    width={500}
-                    height={500}
-                    className="w-100 md:w-125 h-auto"
+                    width={300}
+                    height={300}
+                    className="w-75 md:w-125 h-auto pixel-art"
                     priority
                 />
             </div>

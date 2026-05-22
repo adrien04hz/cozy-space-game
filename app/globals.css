@@ -3,3 +3,7 @@
 body {
   font-family: var(--font-plus-jakarta);
 }
+
+.pixel-art {
+  image-rendering: pixelated;
+}
