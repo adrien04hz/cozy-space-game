@@ -12,13 +12,13 @@ export default function Tile({ x, y }: TileProps) {
         top: y,
       }}
       width="64"
-      height="32"
+      height="24"
     >
       <polygon
-        points="32,0 64,16 32,32 0,16"
+        points="32,0 64,12 32,24 0,12"
         fill="transparent"
-        stroke="white"
-        strokeOpacity="0.3"
+        stroke="red"
+        strokeOpacity="0.9"
       />
     </svg>
   );

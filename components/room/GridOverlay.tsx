@@ -3,7 +3,7 @@ import Tile from "./Tile";
 const GRID_SIZE = 6;
 
 const TILE_WIDTH = 64;
-const TILE_HEIGHT = 32;
+const TILE_HEIGHT = 24;
 
 export default function GridOverlay() {
     const tiles = [];
@@ -16,14 +16,23 @@ export default function GridOverlay() {
             tiles.push(
                 <Tile 
                     key={`${row}-${col}`}
-                    x={x+190}
-                    y={y+110}
+                    x={x}
+                    y={y}
                 />
             );
         }
     }
     return (
-        <div className="absolute inset-0 pointer-events-none">
+        <div
+            className="
+                absolute
+                left-[48.5%]
+                top-[67%]
+                -translate-x-1/2
+                -translate-y-1/2
+                
+            "
+        >
             {tiles}
         </div>
     );
