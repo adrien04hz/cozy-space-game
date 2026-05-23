@@ -33,6 +33,16 @@ export default function GridOverlay() {
                     hovered={hoveredTile == tileId}
                     onHover={() => setHoveredTile(tileId)}
                     onLeave={() => setHoveredTile(null)}
+                    onClick={() => {
+                        setPlacedFurniture((prev) => [
+                            ...prev,
+                            {
+                                x: col,
+                                y: row,
+                                id: crypto.randomUUID(),
+                            },
+                        ]);
+                    }}
                 />
             );
         }

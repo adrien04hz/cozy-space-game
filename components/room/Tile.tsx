@@ -5,6 +5,7 @@ type TileProps = {
   hovered: boolean;
   onHover: () => void;
   onLeave: () => void;
+  onClick: () => void;
 };
 
 export default function Tile({
@@ -12,7 +13,8 @@ export default function Tile({
   y,
   hovered,
   onHover,
-  onLeave
+  onLeave,
+  onClick
 }: TileProps) {
   return (
     <svg
@@ -26,6 +28,7 @@ export default function Tile({
 
       onMouseEnter={onHover}
       onMouseLeave={onLeave}
+      onClick={onClick}
     >
       <polygon
         points="32,0 64,12 32,24 0,12"
