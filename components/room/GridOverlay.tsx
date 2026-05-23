@@ -13,6 +13,11 @@ export default function GridOverlay() {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
+    const [placedFurniture, setPlacedFurniture] = useState<{
+        x: number;
+        y: number;
+        id: string;
+    }[]>([]);
 
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
