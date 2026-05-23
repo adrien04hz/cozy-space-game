@@ -26,13 +26,22 @@ export default function GridOverlay() {
         <div
             className="
                 absolute
-                left-[48.5%]
-                top-[67%]
-                -translate-x-1/2
-                -translate-y-1/2
+                inset-0
+                border
+                border-white
             "
         >
-            {tiles}
+            <div className="
+                absolute
+                left-[38.7%]
+                top-[68%]
+                -translate-x-1/2
+                -translate-y-1/2
+                border
+                border-white
+            ">
+                {tiles}
+            </div>
         </div>
     );
 }

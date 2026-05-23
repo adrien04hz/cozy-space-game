@@ -7,19 +7,25 @@ export default function Room() {
     return (
         <div className="relative w-full flex justify-center items-center">
             {/* Room */}
-            <div className="relative md:w-125 md:h-125 w-110 h-110">
+            {/* <div className="relative md:w-125 md:h-125 w-110 h-110"> */}
+            <div className="
+                relative
+                w-[90vw]
+                max-w-125
+                aspect-square
+            ">
                 <Image
                     src="/assets/rooms/Cuarto_8.png"
                     alt="Room"
-                    width={300}
-                    height={300}
-                    className="w-full h-full pixel-art"
+                    className="pixel-art object-contain"
                     priority
+                    fill
                 />
-            </div>
+                
+                {/* Grid */}
+                <GridOverlay/>
 
-            {/* Grid */}
-            <GridOverlay/>
+            </div>
         </div>
     );
 }
