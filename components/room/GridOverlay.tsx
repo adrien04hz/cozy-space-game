@@ -66,6 +66,24 @@ export default function GridOverlay() {
         );
     };
 
+    const isPlacementValid =
+        footprintTiles.every((tile) => {
+
+            const insideGrid =
+                tile.x >= 0 &&
+                tile.y >= 0 &&
+                tile.x < GRID_SIZE &&
+                tile.y < GRID_SIZE;
+
+            if (!insideGrid)
+                return false;
+
+            return !isTileOccupied(
+                tile.x,
+                tile.y
+            );
+        });
+
     return (
         <div
             className="
