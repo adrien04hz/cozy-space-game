@@ -34,6 +34,8 @@ export default function GridOverlay() {
                     onHover={() => setHoveredTile(tileId)}
                     onLeave={() => setHoveredTile(null)}
                     onClick={() => {
+                        if (isTileOccupied(col, row)) return;
+                        
                         setPlacedFurniture((prev) => [
                             ...prev,
                             {
@@ -47,6 +49,18 @@ export default function GridOverlay() {
             );
         }
     }
+
+    const isTileOccupied = (
+        x: number,
+        y: number
+    ) => {
+        return placedFurniture.some(
+            (furniture) =>
+                furniture.x === x &&
+                furniture.y === y
+        );
+    };
+
     return (
         <div
             className="
