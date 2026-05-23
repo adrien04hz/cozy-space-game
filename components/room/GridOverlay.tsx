@@ -62,8 +62,8 @@ export default function GridOverlay() {
                     {tiles}
 
                     <Furniture 
-                        gridX={4}
-                        gridY={2}
+                        gridX={0}
+                        gridY={0}
                     />
                 </div>
             </div>

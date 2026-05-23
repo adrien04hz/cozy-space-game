@@ -31,19 +31,24 @@ export default function Furniture({
             style={{
                 left: screenX,
                 top: screenY,
-                transform: `
-                    translateX(-26.5%)
-                    translateY(-80%)
-                `,
             }}
         >
-            <Image
-                src="/assets/furniture/Camas/Cama_1.png"
-                alt="Bed"
-                width={200}
-                height={200}
-                className="pixel-art"
-            />
+            <div
+                className="
+                    translate-x-[-38%]
+                    translate-y-[-115%]
+                    md:translate-x-[-26.5%]
+                    md:translate-y-[-82%]
+                "
+            >
+                <Image
+                    src="/assets/furniture/Camas/Cama_1.png"
+                    alt="Bed"
+                    width={200}
+                    height={200}
+                    className="pixel-art"
+                />
+            </div>
         </div>
     );
 }
