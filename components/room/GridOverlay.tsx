@@ -3,6 +3,7 @@ import { useState } from "react";
 import Tile from "./Tile";
 import Furniture from "../furniture/Furniture";
 import { isoToScreen } from "@/lib/isometric";
+import { getFurnitureTiles } from "@/lib/furniture";
 
 const GRID_SIZE = 6;
 
@@ -13,6 +14,10 @@ export default function GridOverlay() {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
+    const footprintTiles = hoveredCoords
+        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], 1, 2)
+        : [];
+
     const [placedFurniture, setPlacedFurniture] = useState<{
         x: number;
         y: number;
@@ -35,7 +40,7 @@ export default function GridOverlay() {
                     onLeave={() => setHoveredTile(null)}
                     onClick={() => {
                         if (isTileOccupied(col, row)) return;
-                        
+
                         setPlacedFurniture((prev) => [
                             ...prev,
                             {
