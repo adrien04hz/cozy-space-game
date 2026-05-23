@@ -12,6 +12,7 @@ const TILE_HEIGHT = 24;
 export default function GridOverlay() {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
+    const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
 
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
@@ -61,10 +62,15 @@ export default function GridOverlay() {
                 >
                     {tiles}
 
-                    <Furniture 
-                        gridX={0}
-                        gridY={0}
-                    />
+                    {
+                        hoveredCoords && (
+                            <Furniture
+                                gridX={hoveredCoords[1]}
+                                gridY={hoveredCoords[0]}
+                                preview
+                            />
+                        )
+                    }
                 </div>
             </div>
         </div>

@@ -6,6 +6,7 @@ import { isoToScreen } from "@/lib/isometric";
 type FurnitureProps = {
     gridX: number;
     gridY: number;
+    preview?: boolean;
 };
 
 const TILE_WIDTH = 64;
@@ -14,6 +15,7 @@ const TILE_HEIGHT = 24;
 export default function Furniture({
     gridX,
     gridY,
+    preview
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -26,6 +28,7 @@ export default function Furniture({
                 scale-75
                 md:scale-100
                 origin-bottom
+                pointer-events-none
             "
 
             style={{
@@ -46,7 +49,7 @@ export default function Furniture({
                     alt="Bed"
                     width={200}
                     height={200}
-                    className="pixel-art"
+                    className={`pixel-art ${preview ? 'opacity-50' : ''}`}
                 />
             </div>
         </div>
