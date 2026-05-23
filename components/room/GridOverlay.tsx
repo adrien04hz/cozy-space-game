@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Tile from "./Tile";
+import Furniture from "../furniture/Furniture";
 
 const GRID_SIZE = 6;
 
@@ -58,6 +59,11 @@ export default function GridOverlay() {
                     }}
                 >
                     {tiles}
+
+                    <Furniture 
+                        gridX={2}
+                        gridY={2}
+                    />
                 </div>
             </div>
         </div>
