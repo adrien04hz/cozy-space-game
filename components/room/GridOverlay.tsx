@@ -40,8 +40,8 @@ export default function GridOverlay() {
             <div 
                 className="
                     absolute
-                    left-[50%]
-                    top-[80%]
+                    left-[49.8%]
+                    top-[81%]
                     -translate-x-1/2
                     -translate-y-1/2
                     scale-78
