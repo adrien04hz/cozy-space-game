@@ -30,7 +30,6 @@ export default function GridOverlay() {
                 top-[67%]
                 -translate-x-1/2
                 -translate-y-1/2
-                
             "
         >
             {tiles}
