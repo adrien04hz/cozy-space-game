@@ -23,22 +23,25 @@ export default function Furniture({
             className="
                 absolute
                 z-10
+                scale-75
+                md:scale-100
+                origin-bottom
             "
 
             style={{
                 left: screenX,
                 top: screenY,
                 transform: `
-                    translateX(-10%)
-                    translateY(-75%)
+                    translateX(-26.5%)
+                    translateY(-80%)
                 `,
             }}
         >
             <Image
                 src="/assets/furniture/Camas/Cama_1.png"
                 alt="Bed"
-                width={120}
-                height={120}
+                width={200}
+                height={200}
                 className="pixel-art"
             />
         </div>
