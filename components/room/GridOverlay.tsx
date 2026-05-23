@@ -45,10 +45,8 @@ export default function GridOverlay() {
                     top-[81%]
                     -translate-x-1/2
                     -translate-y-1/2
-                    scale-78
+                    scale-75
                     md:scale-100
-                    border
-                    border-white
                     rotate-[-0.2deg]
                 "
                 style={{
@@ -64,8 +62,8 @@ export default function GridOverlay() {
                     {tiles}
 
                     <Furniture 
-                        gridX={2}
-                        gridY={2}
+                        gridX={0}
+                        gridY={0}
                     />
                 </div>
             </div>

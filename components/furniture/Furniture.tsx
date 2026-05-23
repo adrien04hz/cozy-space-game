@@ -28,6 +28,10 @@ export default function Furniture({
             style={{
                 left: screenX,
                 top: screenY,
+                transform: `
+                    translateX(-10%)
+                    translateY(-75%)
+                `,
             }}
         >
             <Image
