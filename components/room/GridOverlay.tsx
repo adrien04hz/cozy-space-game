@@ -27,20 +27,30 @@ export default function GridOverlay() {
             className="
                 absolute
                 inset-0
-                border
-                border-white
             "
         >
-            <div className="
-                absolute
-                left-[38.7%]
-                top-[68%]
-                -translate-x-1/2
-                -translate-y-1/2
-                border
-                border-white
-            ">
-                {tiles}
+            <div 
+                className="
+                    absolute
+                    left-[50%]
+                    top-[80%]
+                    -translate-x-1/2
+                    -translate-y-1/2
+                    scale-78
+                    md:scale-100
+                "
+                style={{
+                    width: `${GRID_SIZE * TILE_WIDTH}px`,
+                    height: `${GRID_SIZE * TILE_HEIGHT}px`,
+                }}
+            >
+                <div
+                    style={{
+                        transform: `translateX(${((GRID_SIZE * TILE_WIDTH) / 2) - 30}px)`
+                    }}
+                >
+                    {tiles}
+                </div>
             </div>
         </div>
     );

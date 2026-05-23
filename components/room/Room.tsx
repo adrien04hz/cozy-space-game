@@ -20,6 +20,7 @@ export default function Room() {
                     className="pixel-art object-contain"
                     priority
                     fill
+                    sizes="(max-width: 500px) 100vw"
                 />
                 
                 {/* Grid */}
