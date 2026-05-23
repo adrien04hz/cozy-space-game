@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { isoToScreen } from "@/lib/isometric";
 
 type FurnitureProps = {
     gridX: number;
@@ -15,8 +16,7 @@ export default function Furniture({
     gridY,
 }: FurnitureProps) {
 
-    const screenX = (gridX - gridY) * (TILE_WIDTH / 2);
-    const screenY = (gridX + gridY) * (TILE_HEIGHT / 2);
+    const { screenX, screenY } = isoToScreen(gridX, gridY);
 
     return (
         <div
@@ -28,10 +28,6 @@ export default function Furniture({
             style={{
                 left: screenX,
                 top: screenY,
-                transform: `
-                    translateX(160px)
-                    translateY(0px)
-                `,
             }}
         >
             <Image

@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Tile from "./Tile";
 import Furniture from "../furniture/Furniture";
+import { isoToScreen } from "@/lib/isometric";
 
 const GRID_SIZE = 6;
 
@@ -15,15 +16,14 @@ export default function GridOverlay() {
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
             const tileId = `${row}-${col}`;
-            const x = (col - row) * (TILE_WIDTH / 2);
-            const y = (col + row) * (TILE_HEIGHT / 2);
+            const { screenX, screenY } = isoToScreen(col, row);
 
             tiles.push(
                 <Tile 
                     key={tileId}
                     id={tileId}
-                    x={x}
-                    y={y}
+                    x={screenX}
+                    y={screenY}
                     hovered={hoveredTile == tileId}
                     onHover={() => setHoveredTile(tileId)}
                     onLeave={() => setHoveredTile(null)}
@@ -47,6 +47,9 @@ export default function GridOverlay() {
                     -translate-y-1/2
                     scale-78
                     md:scale-100
+                    border
+                    border-white
+                    rotate-[-0.2deg]
                 "
                 style={{
                     width: `${GRID_SIZE * TILE_WIDTH}px`,
