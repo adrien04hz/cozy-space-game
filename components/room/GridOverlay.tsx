@@ -86,6 +86,17 @@ export default function GridOverlay() {
                             />
                         )
                     }
+
+
+                    {
+                        placedFurniture.map((furniture) => (
+                            <Furniture
+                                key={furniture.id}
+                                gridX={furniture.x}
+                                gridY={furniture.y}
+                            />
+                        ))
+                    }
                 </div>
             </div>
         </div>
