@@ -10,7 +10,11 @@ const GRID_SIZE = 6;
 const TILE_WIDTH = 64;
 const TILE_HEIGHT = 24;
 
-export default function GridOverlay() {
+export default function GridOverlay({
+    worldScale
+} : {
+    worldScale: number,
+}) {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
@@ -141,7 +145,7 @@ export default function GridOverlay() {
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
             const tileId = `${row}-${col}`;
-            const { screenX, screenY } = isoToScreen(col, row);
+            const { screenX, screenY } = isoToScreen(col, row, worldScale);
 
             tiles.push(
                 <Tile 
@@ -193,15 +197,15 @@ export default function GridOverlay() {
                     absolute
                     left-[49.8%]
                     top-[81%]
-                    -translate-x-1/2
-                    -translate-y-1/2
-                    scale-70
-                    md:scale-100
-                    rotate-[-0.2deg]
                 "
                 style={{
                     width: `${GRID_SIZE * TILE_WIDTH}px`,
                     height: `${GRID_SIZE * TILE_HEIGHT}px`,
+                    transform: `
+                        translate(-50%, -50%)
+                        scale(${worldScale})
+                        rotate(-0.2deg)
+                    `
                 }}
             >
                 <div
