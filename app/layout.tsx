@@ -1,5 +1,3 @@
-import BottomNavBar from "@/components/navbar/BottomNavbar";
-import AppBar from "@/components/appbar/AppBar";
 import localFont from "next/font/local";
 import type { Metadata } from "next";
 import "./globals.css";
@@ -24,18 +22,7 @@ export default function RootLayout({
       lang="en"
     >
       <body className={`h-screen max-h-screen flex flex-col ${plusJakarta.variable}`}>
-        <AppBar/>
-        <main className="
-          flex-1
-          flex
-          justify-center
-          items-center
-          bg-[#1b1a1a]
-          overflow-hidden
-        ">
-          {children}
-        </main>
-        <BottomNavBar/>
+        {children}
       </body>
     </html>
   );
