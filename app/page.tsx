@@ -125,9 +125,9 @@ export default function Home() {
             <div className="w-full h-38 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
               {
                 furnitureData
-                ? furnitureData[2].btns[1].furniture.map(
+                ? furnitureData[2].btns[2].furniture.map(
                   (furniture, index) => (
-                    <div key={index} className="h-16 w-16 border rounded-lg"
+                    <div key={index} className="h-18 w-18 border rounded-lg"
                       style={{
                         background: C.BG_FURNITURE_SQUARE,
                         borderColor: C.BORDER_FURNITURE_SQUARE
@@ -139,7 +139,7 @@ export default function Home() {
                         src={furniture}
                         width={120}
                         height={120}
-                        className="w-full h-full object-contain pixel-art -translate-y-3"
+                        className="w-full h-full object-contain pixel-art -translate-y-2"
                       />
                     </div>
                   )

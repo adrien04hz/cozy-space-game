@@ -17,10 +17,10 @@ export default function BottomNavBar ({furnitures} : Props) {
                 left-0
 
                 w-full
-                h-24
-                md:h-30
+                h-18
+                md:h-25
 
-                min-h-20
+                min-h-18
 
                 z-50
 
@@ -40,8 +40,8 @@ export default function BottomNavBar ({furnitures} : Props) {
             {
                 furnitures.map(
                     (furniture) => (
-                        <div key={furniture.id} className="w-20 h-20 relative flex items-center justify-center">
-                            {true && (<div className="absolute z-40 w-16 h-16 rounded-2xl shadow-black/25 shadow-md"
+                        <div key={furniture.id} className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center">
+                            {true && (<div className="absolute z-40 w-12 h-12 md:h-16 md:w-16 rounded-xl shadow-black/25 shadow-md"
                                 style={{
                                     background: `${C.BG_BTN_NAV}`,
                                     opacity: '0.7',
