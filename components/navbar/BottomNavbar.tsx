@@ -1,7 +1,7 @@
 "use client";
 import { Furniture } from "@/types/furniture";
 import Image from "next/image";
-import { Constants as C } from "@/utils/constans";
+import { Constants as C } from "@/utils/constants";
 
 interface Props {
     furnitures: Furniture[];
@@ -37,15 +37,20 @@ export default function BottomNavBar ({furnitures} : Props) {
             {
                 furnitures.map(
                     (furniture) => (
-                        <div key={furniture.id} className="w-20 h-20 relative border flex items-center justify-center">
+                        <div key={furniture.id} className="w-20 h-20 relative flex items-center justify-center">
+                            <div className="absolute z-40 w-16 h-16 rounded-2xl"
+                                style={{
+                                    background: `${C.BG_BTN_NAV}`,
+                                    opacity: '0.7'
+                                }}
+                            />
                             <Image
                                 key={furniture.id}
                                 alt="Furniture Icon"
                                 src={furniture.icon}
                                 width={120}
                                 height={120}
-                                className="pixel-art object-contain"
-
+                                className="pixel-art object-contain z-50"
                                 style={{
                                     transform: `
                                         translateY(-${furniture.offset}%)
