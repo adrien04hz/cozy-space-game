@@ -12,6 +12,12 @@ export default function Home() {
   const [furnitureData, setFurnitureData] = useState<Furniture[] | null>(null);
   const debug = true;
 
+  const [selectedId, setSelectedId] = useState<number>(1);
+
+  const selectId = (id:number) => {
+    setSelectedId(id);
+  }
+
   useEffect(() => {
       fetch("/data/furniture.json")
           .then((res) => res.json())
@@ -156,6 +162,8 @@ export default function Home() {
 
     <BottomNavBar
       furnitures={furnitureData ?? []}
+      index={selectedId}
+      setId={selectId}
     />
   </>
   );

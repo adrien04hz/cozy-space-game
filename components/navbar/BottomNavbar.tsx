@@ -6,10 +6,10 @@ import { Constants as C } from "@/utils/constants";
 interface Props {
     furnitures: Furniture[];
     index: number;
-    onClick: () => void;
+    setId: (id: number) => void;
 }
 
-export default function BottomNavBar ({furnitures, index = 0, onClick} : Props) {
+export default function BottomNavBar ({furnitures, index = 1, setId} : Props) {
 
     return (
         <div 
@@ -42,8 +42,11 @@ export default function BottomNavBar ({furnitures, index = 0, onClick} : Props) 
             {
                 furnitures.map(
                     (furniture) => (
-                        <div key={furniture.id} className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center">
-                            {true && (<div className="absolute z-40 w-12 h-12 md:h-16 md:w-16 rounded-xl shadow-black/25 shadow-md"
+                        <div key={furniture.id} className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center"
+                            onClick={() => setId(furniture.id)}
+
+                        >
+                            { index == furniture.id && (<div className="absolute z-40 w-12 h-12 md:h-16 md:w-16 rounded-xl shadow-black/25 shadow-md"
                                 style={{
                                     background: `${C.BG_BTN_NAV}`,
                                     opacity: '0.7',

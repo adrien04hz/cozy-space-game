@@ -1,5 +1,5 @@
 export interface Furniture {
-    id:   string;
+    id:   number;
     icon: string;
     offset: number;
     scale?: number;
