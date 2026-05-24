@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Tile from "./Tile";
 import Furniture from "../furniture/Furniture";
 import { isoToScreen } from "@/lib/isometric";
@@ -23,6 +23,8 @@ export default function GridOverlay() {
         y: number;
         id: string;
     }[]>([]);
+
+    const [rotation, setRotation] = useState(0);
 
     const isTileOccupied = (
         x: number,
@@ -52,6 +54,36 @@ export default function GridOverlay() {
                 tile.y
             );
         });
+
+    useEffect(() => {
+
+        const handleKeyDown = (
+            e: KeyboardEvent
+        ) => {
+
+            if (e.key.toLowerCase() === "r") {
+
+                setRotation((prev) =>
+                    prev === 0 ? 90 : 0
+                );
+
+            }
+
+        };
+
+        window.addEventListener(
+            "keydown",
+            handleKeyDown
+        );
+
+        return () => {
+            window.removeEventListener(
+                "keydown",
+                handleKeyDown
+            );
+        };
+
+    }, []);
 
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
