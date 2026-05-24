@@ -26,7 +26,7 @@ export default function BottomNavBar ({furnitures} : Props) {
 
                 flex
                 items-center
-                justify-center
+                justify-between
             `}
 
             style={{
@@ -37,7 +37,7 @@ export default function BottomNavBar ({furnitures} : Props) {
             {
                 furnitures.map(
                     (furniture) => (
-                        <div key={furniture.id} className="w-30 h-30 relative border flex items-center justify-center">
+                        <div key={furniture.id} className="w-20 h-20 relative border flex items-center justify-center">
                             <Image
                                 key={furniture.id}
                                 alt="Furniture Icon"
