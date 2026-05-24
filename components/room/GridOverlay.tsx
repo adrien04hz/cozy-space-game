@@ -230,6 +230,14 @@ export default function GridOverlay() {
                                 gridX={furniture.x}
                                 gridY={furniture.y}
                                 isFlipped={furniture.isFlipped}
+
+                                interactive
+
+                                onClick={() => {
+                                    setSelectedFurnitureId(
+                                        furniture.id
+                                    );
+                                }}
                             />
                         ))
                     }
