@@ -7,18 +7,18 @@ type FurnitureProps = {
     gridX: number;
     gridY: number;
     preview?: boolean;
+    isFlipped?: boolean;
 };
-
-const TILE_WIDTH = 64;
-const TILE_HEIGHT = 24;
 
 export default function Furniture({
     gridX,
     gridY,
-    preview
+    preview,
+    isFlipped
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
+    const tanslateX = isFlipped ? -42.2 : -26.5;
 
     return (
         <div
@@ -37,12 +37,21 @@ export default function Furniture({
             }}
         >
             <div
-                className="
-                    translate-x-[-38%]
+                className={`
+                    ${isFlipped 
+                        ? "translate-x-[-52%] md:translate-x-[-42.2%]"
+                        : "translate-x-[-38%] md:translate-x-[-26.5%]"
+                    }
+                    
                     translate-y-[-115%]
-                    md:translate-x-[-26.5%]
                     md:translate-y-[-82%]
-                "
+                `}
+
+                style={{
+                    transform: `
+                        scaleX(${isFlipped ? -1 : 1})
+                    `,
+                }}
             >
                 <Image
                     src="/assets/furniture/Camas/Cama_1.png"

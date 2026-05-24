@@ -14,17 +14,22 @@ export default function GridOverlay() {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
+    const [isFlipped, setIsFlipped] = useState(false);
+
+    const furnitureWidth = !isFlipped ? 2 : 1;
+    const furnitureHeight = !isFlipped ? 1 : 2;
+
     const footprintTiles = hoveredCoords
-        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], 2, 1)
+        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth, furnitureHeight)
         : [];
 
     const [placedFurniture, setPlacedFurniture] = useState<{
         x: number;
         y: number;
         id: string;
+        isFlipped: boolean;
     }[]>([]);
 
-    const [rotation, setRotation] = useState(0);
 
     const isTileOccupied = (
         x: number,
@@ -63,8 +68,8 @@ export default function GridOverlay() {
 
             if (e.key.toLowerCase() === "r") {
 
-                setRotation((prev) =>
-                    prev === 0 ? 90 : 0
+                setIsFlipped((prev) =>
+                    !prev ? true : false
                 );
 
             }
@@ -108,6 +113,7 @@ export default function GridOverlay() {
                                 x: col,
                                 y: row,
                                 id: crypto.randomUUID(),
+                                isFlipped: isFlipped,
                             },
                         ]);
                     }}
@@ -161,6 +167,7 @@ export default function GridOverlay() {
                                 gridX={hoveredCoords[1]}
                                 gridY={hoveredCoords[0]}
                                 preview
+                                isFlipped={isFlipped}
                             />
                         )
                     }
@@ -172,6 +179,7 @@ export default function GridOverlay() {
                                 key={furniture.id}
                                 gridX={furniture.x}
                                 gridY={furniture.y}
+                                isFlipped={furniture.isFlipped}
                             />
                         ))
                     }
