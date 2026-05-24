@@ -35,7 +35,7 @@ export default function Home() {
         overflow-hidden
 
         mt-15
-        mb-24
+        mb-18
         md:mb-30
       `}
       style={{
