@@ -1,16 +1,35 @@
+import { Constants as C } from "@/utils/constants";
+
 export default function AppBar() {
     return (
-        <div className="
-            fixed
-            top-0
-            left-0
-            
-            w-full
-            h-15
-            
-            bg-amber-800
-            z-50    
-        ">
+        <div 
+            className="
+                fixed
+                top-0
+                left-0
+                border
+                w-full
+                h-20
+                z-50
+                
+                rounded-bl-xl
+                rounded-br-xl
+
+                flex
+                items-center
+                justify-center
+                text-2xl
+                font-semibold
+            "
+
+            style={{
+                background: C.APP_BAR_BG,
+                borderColor: C.APP_BAR_BORDER,
+                color: C.TEXT,
+            }}
+        
+        
+        >
             Cozy Space
         </div>
     );

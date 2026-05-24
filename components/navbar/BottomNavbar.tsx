@@ -38,12 +38,12 @@ export default function BottomNavBar ({furnitures} : Props) {
                 furnitures.map(
                     (furniture) => (
                         <div key={furniture.id} className="w-20 h-20 relative flex items-center justify-center">
-                            <div className="absolute z-40 w-16 h-16 rounded-2xl"
+                            {false && (<div className="absolute z-40 w-16 h-16 rounded-2xl"
                                 style={{
                                     background: `${C.BG_BTN_NAV}`,
                                     opacity: '0.7'
                                 }}
-                            />
+                            />)}
                             <Image
                                 key={furniture.id}
                                 alt="Furniture Icon"
