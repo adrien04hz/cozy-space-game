@@ -125,7 +125,13 @@ export default function Home() {
                 furnitureData 
                 ? furnitureData[selectedId - 1].btns.map(
                   (btn, index) => (
-                    <BtnPanel key={index} active={selectedFurnitureId == index} label={btn.label} index={index} setFurniture={selectFurniture}/>
+                    <BtnPanel 
+                      key={index} 
+                      active={selectedFurnitureId == index}
+                      label={btn.label}
+                      index={index}
+                      setFurniture={selectFurniture}
+                    />
                   )
                 )
                 : <div key={1}></div>
