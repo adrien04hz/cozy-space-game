@@ -2,6 +2,7 @@
 import { Furniture } from "@/types/furniture";
 import Image from "next/image";
 import { Constants as C } from "@/utils/constants";
+import { motion } from "framer-motion";
 
 interface Props {
     furnitures: Furniture[];
@@ -9,7 +10,7 @@ interface Props {
     setId: (id: number) => void;
 }
 
-export default function BottomNavBar ({furnitures, index = 1, setId} : Props) {
+export default function BottomNavBar ({furnitures, index, setId} : Props) {
 
     return (
         <div 
@@ -42,16 +43,37 @@ export default function BottomNavBar ({furnitures, index = 1, setId} : Props) {
             {
                 furnitures.map(
                     (furniture) => (
-                        <div key={furniture.id} className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center"
+                        <div key={furniture.id} 
+                            className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center"
                             onClick={() => setId(furniture.id)}
-
                         >
-                            { index == furniture.id && (<div className="absolute z-40 w-12 h-12 md:h-16 md:w-16 rounded-xl shadow-black/25 shadow-md"
-                                style={{
-                                    background: `${C.BG_BTN_NAV}`,
-                                    opacity: '0.7',
-                                }}
-                            />)}
+                            { index == furniture.id && (
+                                <motion.div
+                                    layoutId="navbar-highlight" 
+                                    className="
+                                        absolute
+                                        z-40
+                                        
+                                        w-12
+                                        h-12
+                                        
+                                        md:h-16
+                                        md:w-16
+                                        
+                                        rounded-xl
+                                        shadow-black/25 shadow-md"
+                                    style={{
+                                        background: `${C.BG_BTN_NAV}`,
+                                        opacity: '0.7',
+                                    }}
+
+                                    transition={{
+                                        type: "spring",
+                                        stiffness: 400,
+                                        damping: 30,
+                                    }}
+                                />
+                            )}
                             <Image
                                 key={furniture.id}
                                 alt="Furniture Icon"
