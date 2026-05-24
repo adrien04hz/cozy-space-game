@@ -28,6 +28,8 @@ export default function GridOverlay() {
         y: number;
         id: string;
         isFlipped: boolean;
+        width: number;
+        height: number;
     }[]>([]);
 
     const canPlaceFurniture = (
@@ -67,9 +69,23 @@ export default function GridOverlay() {
         y: number
     ) => {
         return placedFurniture.some(
-            (furniture) =>
-                furniture.x === x &&
-                furniture.y === y
+            (furniture) => {
+
+                const tiles =
+                    getFurnitureTiles(
+                        furniture.x,
+                        furniture.y,
+                        furniture.width,
+                        furniture.height
+                    );
+
+                return tiles.some(
+                    (tile) =>
+                        tile.x === x &&
+                        tile.y === y
+                );
+
+            }
         );
     };
 
@@ -136,7 +152,7 @@ export default function GridOverlay() {
                     onHover={() => setHoveredTile(tileId)}
                     onLeave={() => setHoveredTile(null)}
                     onClick={() => {
-                        if (isTileOccupied(col, row)) return;
+                        if (!canPlaceFurniture(col, row)) return;
 
                         setPlacedFurniture((prev) => [
                             ...prev,
@@ -145,6 +161,8 @@ export default function GridOverlay() {
                                 y: row,
                                 id: crypto.randomUUID(),
                                 isFlipped: isFlipped,
+                                width: furnitureWidth,
+                                height: furnitureHeight
                             },
                         ]);
                     }}
