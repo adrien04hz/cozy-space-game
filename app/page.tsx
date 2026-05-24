@@ -98,17 +98,40 @@ export default function Home() {
           </div>
 
           <div
-            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative"
+            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative px-2"
             style={{
               background: C.BG_PANEL_FURNITURE,
               borderColor: C.BORDER_PANEL_FURNITURE              
             }}
           >
+            {/* Linea del panel */}
             <div className="absolute h-1.5 w-16 left-1/2 right-1/2 -translate-x-1/2 top-5 rounded-full border border-black/10"
               style={{
                 background: C.PANEL_LINE,
               }}
             />
+
+            {/* Botones */}
+            <div className="w-full mt-10 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
+              {
+                furnitureData 
+                ? furnitureData[0].btns.map(
+                  (btn, index) => (
+                    <button className={`h-8 w-fit px-2 border rounded-md text-sm ${index != 0 ? "border-black/15" : ''}`}
+                      style={{
+                        color: index == 0 ? "white" : C.TEXT,
+                        background: index == 0 ? C.PANEL_BTN_ACTIVE : C.PANEL_BTN_INACTIVE,
+                      }}
+                    >
+                      {btn.label}
+                    </button>
+                  )
+                )
+                : <div></div>
+              }
+
+            </div>
+            <div></div>
           </div>
         </div>
       )}
