@@ -13,6 +13,7 @@ export default function Home() {
   const debug = true;
 
   const [selectedId, setSelectedId] = useState<number>(1);
+  const [selectedFurnitureId, setSelectedFurnitureId] = useState<number>(selectedId - 1);
 
   const selectId = (id:number) => {
     setSelectedId(id);
@@ -117,7 +118,7 @@ export default function Home() {
             <div className="w-full mt-5 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
               {
                 furnitureData 
-                ? furnitureData[0].btns.map(
+                ? furnitureData[selectedId - 1].btns.map(
                   (btn, index) => (
                     <BtnPanel key={index} active={index == 0} label={btn.label}/>
                   )
@@ -131,7 +132,7 @@ export default function Home() {
             <div className="w-full h-38 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
               {
                 furnitureData
-                ? furnitureData[0].btns[0].furniture.map(
+                ? furnitureData[selectedId - 1].btns[0].furniture.map(
                   (furniture, index) => (
                     <div key={index} className="h-18 w-18 border rounded-lg"
                       style={{
