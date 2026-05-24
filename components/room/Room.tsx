@@ -16,7 +16,7 @@ export default function Room() {
                 aspect-square
             ">
                 <Image
-                    src="/assets/rooms/Cuarto_8.png"
+                    src="/assets/rooms/Cuarto_3.png"
                     alt="Room"
                     className="pixel-art object-contain"
                     priority

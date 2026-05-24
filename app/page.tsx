@@ -45,11 +45,11 @@ export default function Home() {
       <Room/>
 
       {debug && (      
-        <div className="w-full h-auto">
-          <div className="w-full border flex items-center justify-between px-2">
+        <div className="w-full h-auto flex flex-col items-center gap-3">
+          <div className="w-full flex items-center justify-between px-2">
 
             <div className="flex items-center justify-center overflow-hidden w-fit">
-              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+              <button className="rounded-full h-12 w-12 overflow-hidden"
                 style={{
                   background: C.BTN_CHECK
                 }}
@@ -66,7 +66,7 @@ export default function Home() {
 
             <div className="flex items-center justify-center gap-2 w-fit">
 
-              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+              <button className="rounded-full h-12 w-12 overflow-hidden"
                 style={{
                   background: C.BTN_ROTATE
                 }}
@@ -80,7 +80,7 @@ export default function Home() {
                 />
               </button>
 
-              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+              <button className="rounded-full h-12 w-12 overflow-hidden"
                 style={{
                   background: C.BTN_DELETE
                 }}
@@ -98,11 +98,17 @@ export default function Home() {
           </div>
 
           <div
-            className="h-42 w-full"
+            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative"
             style={{
-              background: C.BG_PANEL_FURNITURE
+              background: C.BG_PANEL_FURNITURE,
+              borderColor: C.BORDER_PANEL_FURNITURE              
             }}
           >
+            <div className="absolute h-1.5 w-16 left-1/2 right-1/2 -translate-x-1/2 top-5 rounded-full border border-black/10"
+              style={{
+                background: C.PANEL_LINE,
+              }}
+            />
           </div>
         </div>
       )}
