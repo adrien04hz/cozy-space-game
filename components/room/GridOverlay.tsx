@@ -30,6 +30,37 @@ export default function GridOverlay() {
         isFlipped: boolean;
     }[]>([]);
 
+    const canPlaceFurniture = (
+        startX: number,
+        startY: number
+    ) => {
+
+        const tiles =
+            getFurnitureTiles(
+                startX,
+                startY,
+                furnitureWidth,
+                furnitureHeight
+            );
+
+        return tiles.every((tile) => {
+
+            const insideGrid =
+                tile.x >= 0 &&
+                tile.y >= 0 &&
+                tile.x < GRID_SIZE &&
+                tile.y < GRID_SIZE;
+
+            if (!insideGrid)
+                return false;
+
+            return !isTileOccupied(
+                tile.x,
+                tile.y
+            );
+        });
+
+    };
 
     const isTileOccupied = (
         x: number,
