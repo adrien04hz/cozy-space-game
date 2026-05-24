@@ -1,6 +1,8 @@
-{
-    "1": {
+[
+    {
+        "id": "1",
         "icon": "/assets/furniture/Camas/Cama_1.png",
+        "offset": 30,
         "btns": [
             {
                 "id": "btn1_1",
@@ -54,8 +56,10 @@
         ]
     },
 
-    "2": {
+    {
+        "id": "2",
         "icon": "/assets/furniture/Sillones/Sillon_1.png",
+        "offset": 30,
         "btns": [
             {
                 "id": "btn2_1",
@@ -167,8 +171,11 @@
         ]
     },
 
-    "3": {
+    {
+        "id": "3",
         "icon": "/assets/furniture/Plantas/Planta_6.png",
+        "offset": 65,
+        "scale": 180,
         "btns": [
             {
                 "id": "btn3_1",
@@ -230,8 +237,10 @@
         ]
     },
 
-    "4": {
+    {
+        "id": "4",
         "icon": "/assets/furniture/Laptops/Laptop_2.png",
+        "offset": 40,
         "btns": [
             {
                 "id": "btn4_1",
@@ -267,8 +276,10 @@
         ]
     },
 
-    "5": {
+    {
+        "id": "5",
         "icon": "/assets/furniture/Peluches/Peluche_2.png",
+        "offset": 50,
         "btns": [
             {
                 "id": "btn5_1",
@@ -292,4 +303,4 @@
             }
         ]
     }
-}
+]
