@@ -15,7 +15,7 @@ export default function GridOverlay() {
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
     const footprintTiles = hoveredCoords
-        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], 1, 2)
+        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], 2, 1)
         : [];
 
     const [placedFurniture, setPlacedFurniture] = useState<{
@@ -23,37 +23,6 @@ export default function GridOverlay() {
         y: number;
         id: string;
     }[]>([]);
-
-    for (let row = 0; row < GRID_SIZE; row++) {
-        for (let col = 0; col < GRID_SIZE; col++) {
-            const tileId = `${row}-${col}`;
-            const { screenX, screenY } = isoToScreen(col, row);
-
-            tiles.push(
-                <Tile 
-                    key={tileId}
-                    id={tileId}
-                    x={screenX}
-                    y={screenY}
-                    hovered={hoveredTile == tileId}
-                    onHover={() => setHoveredTile(tileId)}
-                    onLeave={() => setHoveredTile(null)}
-                    onClick={() => {
-                        if (isTileOccupied(col, row)) return;
-
-                        setPlacedFurniture((prev) => [
-                            ...prev,
-                            {
-                                x: col,
-                                y: row,
-                                id: crypto.randomUUID(),
-                            },
-                        ]);
-                    }}
-                />
-            );
-        }
-    }
 
     const isTileOccupied = (
         x: number,
@@ -83,6 +52,46 @@ export default function GridOverlay() {
                 tile.y
             );
         });
+
+    for (let row = 0; row < GRID_SIZE; row++) {
+        for (let col = 0; col < GRID_SIZE; col++) {
+            const tileId = `${row}-${col}`;
+            const { screenX, screenY } = isoToScreen(col, row);
+
+            tiles.push(
+                <Tile 
+                    key={tileId}
+                    id={tileId}
+                    x={screenX}
+                    y={screenY}
+                    hovered={hoveredTile == tileId}
+                    onHover={() => setHoveredTile(tileId)}
+                    onLeave={() => setHoveredTile(null)}
+                    onClick={() => {
+                        if (isTileOccupied(col, row)) return;
+
+                        setPlacedFurniture((prev) => [
+                            ...prev,
+                            {
+                                x: col,
+                                y: row,
+                                id: crypto.randomUUID(),
+                            },
+                        ]);
+                    }}
+                    previewed={
+                        footprintTiles.some(
+                            (tile) =>
+                                tile.x === col &&
+                                tile.y === row
+                        )
+                    }
+
+                    invalid={!isPlacementValid}
+                />
+            );
+        }
+    }
 
     return (
         <div
