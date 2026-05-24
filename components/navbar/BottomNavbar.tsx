@@ -5,9 +5,11 @@ import { Constants as C } from "@/utils/constants";
 
 interface Props {
     furnitures: Furniture[];
+    index: number;
+    onClick: () => void;
 }
 
-export default function BottomNavBar ({furnitures} : Props) {
+export default function BottomNavBar ({furnitures, index = 0, onClick} : Props) {
 
     return (
         <div 

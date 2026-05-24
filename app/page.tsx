@@ -125,7 +125,7 @@ export default function Home() {
             <div className="w-full h-38 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
               {
                 furnitureData
-                ? furnitureData[2].btns[2].furniture.map(
+                ? furnitureData[0].btns[0].furniture.map(
                   (furniture, index) => (
                     <div key={index} className="h-18 w-18 border rounded-lg"
                       style={{
