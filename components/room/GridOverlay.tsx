@@ -15,6 +15,7 @@ export default function GridOverlay() {
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
     const hoveredCoords = hoveredTile ? hoveredTile.split("-").map(Number) : null;
     const [isFlipped, setIsFlipped] = useState(false);
+    const [selectedFurnitureId, setSelectedFurnitureId] = useState<string | null>(null);
 
     const furnitureWidth = !isFlipped ? 2 : 1;
     const furnitureHeight = !isFlipped ? 1 : 2;
