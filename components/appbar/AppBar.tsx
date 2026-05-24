@@ -20,7 +20,9 @@ export default function AppBar() {
                 justify-center
                 text-2xl
                 font-semibold
-            "
+                shadow-black/5
+                shadow-md
+                "
 
             style={{
                 background: C.APP_BAR_BG,

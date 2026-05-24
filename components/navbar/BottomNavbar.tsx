@@ -26,11 +26,14 @@ export default function BottomNavBar ({furnitures} : Props) {
 
                 flex
                 items-center
-                justify-between
+                justify-center
+
+                border
             `}
 
             style={{
                 background: C.BG_NAV,
+                borderColor: C.BORDER_NAV
             }}
         
         >
@@ -38,10 +41,10 @@ export default function BottomNavBar ({furnitures} : Props) {
                 furnitures.map(
                     (furniture) => (
                         <div key={furniture.id} className="w-20 h-20 relative flex items-center justify-center">
-                            {false && (<div className="absolute z-40 w-16 h-16 rounded-2xl"
+                            {true && (<div className="absolute z-40 w-16 h-16 rounded-2xl shadow-black/25 shadow-md"
                                 style={{
                                     background: `${C.BG_BTN_NAV}`,
-                                    opacity: '0.7'
+                                    opacity: '0.7',
                                 }}
                             />)}
                             <Image

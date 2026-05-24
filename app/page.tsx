@@ -4,6 +4,7 @@ import AppBar from "@/components/appbar/AppBar";
 import BottomNavBar from "@/components/navbar/BottomNavbar";
 import { useState, useEffect } from "react";
 import { Furniture } from "@/types/furniture";
+import { Constants as C } from "@/utils/constants";
 
 export default function Home() {
   const [furnitureData, setFurnitureData] = useState<Furniture[] | null>(null);
@@ -20,16 +21,21 @@ export default function Home() {
   <>
     <AppBar/>
 
-    <main className="
-      flex-1
-      md:pb-30
+    <main 
+      className="
+        flex-1
+        md:pb-30
 
-      flex
-      justify-center
-      items-center
-      overflow-hidden
-      bg-[#1b1a1a]
-    ">
+        flex
+        justify-center
+        items-center
+        overflow-hidden
+      "
+      style={{
+        background: C.MAIN_BG,
+      }}
+    
+    >
       <Room/>
     </main>
 

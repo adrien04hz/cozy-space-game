@@ -1,5 +1,6 @@
 export const Constants = {
-    BG_NAV: "#F2EAE2",
+    BG_NAV: "#FFF8F1",
+    BORDER_NAV: "#F2EAE2",
     BG_BTN_NAV: "#6A5C49", // 70 de opacidad
     BG_PANEL_FURNITURE: "#FAF3EB",
     BORDER_PANEL_FURNITURE: "#ECE3DB",
@@ -16,5 +17,5 @@ export const Constants = {
     MAIN_BG: "#FFF8F1",
     BTN_CHECK: "#CFE0B8",
     BTN_ROTATE: "#CAC0B4",
-    BTN_DELETE: "#B65A5A",
+    BTN_DELETE: "#CFE0B8",
 };
