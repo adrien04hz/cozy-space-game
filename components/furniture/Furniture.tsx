@@ -18,7 +18,7 @@ export default function Furniture({
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
-    const tanslateX = isFlipped ? -42.2 : -26.5;
+    const zIndex = gridX + gridY;
 
     return (
         <div
@@ -34,6 +34,7 @@ export default function Furniture({
             style={{
                 left: screenX,
                 top: screenY,
+                zIndex
             }}
         >
             <div
