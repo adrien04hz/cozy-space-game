@@ -2,19 +2,54 @@
 
 import Image from "next/image";
 import GridOverlay from "./GridOverlay";
+import { useRef, useState, useEffect } from "react";
 
 export default function Room() {
+    const roomRef = useRef<HTMLDivElement>(null);
+    const [worldScale, setWorldScale] = useState(1);
+
+    useEffect(() => {
+
+        const updateScale = () => {
+
+            if (!roomRef.current)
+                return;
+
+            const width =
+                roomRef.current.offsetWidth;
+
+            setWorldScale(width / 300);
+        };
+
+        updateScale();
+
+        window.addEventListener(
+            "resize",
+            updateScale
+        );
+
+        return () => {
+            window.removeEventListener(
+                "resize",
+                updateScale
+            );
+        };
+
+    }, []);
+
     return (
         <div className="relative w-full flex justify-center items-center">
             {/* Room */}
-            {/* <div className="relative md:w-125 md:h-125 w-110 h-110"> */}
-            <div className="
-                relative
-                w-[90vw]
-                max-w-125
-                max-h-[70vh]
-                aspect-square
-            ">
+            <div 
+                ref={roomRef}
+                className="
+                    relative
+                    w-[90vw]
+                    max-w-125
+                    max-h-[70vh]
+                    aspect-square
+                "
+            >
                 <Image
                     src="/assets/rooms/Cuarto_3.png"
                     alt="Room"
@@ -25,7 +60,9 @@ export default function Room() {
                 />
                 
                 {/* Grid */}
-                <GridOverlay/>
+                <GridOverlay
+                    worldScale={worldScale}
+                />
 
             </div>
         </div>
