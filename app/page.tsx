@@ -5,9 +5,11 @@ import BottomNavBar from "@/components/navbar/BottomNavbar";
 import { useState, useEffect } from "react";
 import { Furniture } from "@/types/furniture";
 import { Constants as C } from "@/utils/constants";
+import Image from "next/image";
 
 export default function Home() {
   const [furnitureData, setFurnitureData] = useState<Furniture[] | null>(null);
+  const debug = true;
 
   useEffect(() => {
       fetch("/data/furniture.json")
@@ -22,22 +24,91 @@ export default function Home() {
     <AppBar/>
 
     <main 
-      className="
+      className={`
         flex-1
-        md:pb-30
 
         flex
-        justify-center
+        flex-col
+        ${debug ? "justify-between" : "justify-center"}
         items-center
         overflow-hidden
-      "
+
+        mt-15
+        mb-24
+        md:mb-30
+      `}
       style={{
         background: C.MAIN_BG,
       }}
     
     >
       <Room/>
+
+      {debug && (      
+        <div className="w-full h-auto">
+          <div className="w-full border flex items-center justify-between px-2">
+
+            <div className="flex items-center justify-center overflow-hidden w-fit">
+              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+                style={{
+                  background: C.BTN_CHECK
+                }}
+              >
+                <Image 
+                  alt="Icono"
+                  src={"/assets/btnIcons/check.png"}
+                  width={512}
+                  height={512}
+                  className="object-contain w-full h-full scale-150"
+                />
+              </button>
+            </div>
+
+            <div className="flex items-center justify-center gap-2 w-fit">
+
+              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+                style={{
+                  background: C.BTN_ROTATE
+                }}
+              >
+                <Image 
+                  alt="Icono"
+                  src={"/assets/btnIcons/rotate.png"}
+                  width={512}
+                  height={512}
+                  className="object-contain w-full h-full scale-70"
+                />
+              </button>
+
+              <button className="rounded-full h-13.5 w-13.5 overflow-hidden"
+                style={{
+                  background: C.BTN_DELETE
+                }}
+              >
+                <Image 
+                  alt="Icono"
+                  src={"/assets/btnIcons/delete.png"}
+                  width={512}
+                  height={512}
+                  className="object-contain w-full h-full scale-70"
+                />
+              </button>
+
+            </div>
+          </div>
+
+          <div
+            className="h-42 w-full"
+            style={{
+              background: C.BG_PANEL_FURNITURE
+            }}
+          >
+          </div>
+        </div>
+      )}
+
     </main>
+
 
     <BottomNavBar
       furnitures={furnitureData ?? []}

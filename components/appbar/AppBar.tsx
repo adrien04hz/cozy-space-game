@@ -9,7 +9,7 @@ export default function AppBar() {
                 left-0
                 border
                 w-full
-                h-20
+                h-15
                 z-50
                 
                 rounded-bl-xl

@@ -17,5 +17,5 @@ export const Constants = {
     MAIN_BG: "#FFF8F1",
     BTN_CHECK: "#CFE0B8",
     BTN_ROTATE: "#CAC0B4",
-    BTN_DELETE: "#CFE0B8",
+    BTN_DELETE: "#B65A5A",
 };
