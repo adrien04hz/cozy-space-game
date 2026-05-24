@@ -10,6 +10,7 @@ type FurnitureProps = {
     isFlipped?: boolean;
     interactive?: boolean;
     onClick?: () => void;
+    selected?: boolean;
 };
 
 export default function Furniture({
@@ -19,6 +20,7 @@ export default function Furniture({
     isFlipped,
     interactive,
     onClick,
+    selected
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -32,9 +34,7 @@ export default function Furniture({
                 scale-75
                 md:scale-100
                 origin-bottom
-                ${interactive
-                    ? "pointer-events-auto"
-                    : "pointer-events-none"}
+                pointer-events-none
             `}
 
             style={{
@@ -42,7 +42,6 @@ export default function Furniture({
                 top: screenY,
                 zIndex
             }}
-            onClick={onClick}
         >
             <div
                 className={`
@@ -66,8 +65,25 @@ export default function Furniture({
                     alt="Bed"
                     width={200}
                     height={200}
-                    className={`pixel-art ${preview ? 'opacity-50' : ''}`}
+                    className={`pixel-art ${preview ? 'opacity-50' : ''} ${selected ? "brightness-125" : ""}`}
                 />
+
+                {interactive && (<div
+                    className="
+                        absolute
+                        bottom-6
+                        left-1/2
+                        -translate-x-1/2
+                        w-8
+                        h-5
+                        pointer-events-auto
+                        border
+                        border-white
+                        hover:cursor-pointer
+                    "
+
+                    onClick={onClick}
+                />)}
             </div>
         </div>
     );

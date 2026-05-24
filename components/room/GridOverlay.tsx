@@ -238,6 +238,10 @@ export default function GridOverlay() {
                                         furniture.id
                                     );
                                 }}
+
+                                selected={
+                                    selectedFurnitureId === furniture.id
+                                }
                             />
                         ))
                     }
