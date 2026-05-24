@@ -6,6 +6,7 @@ import { useState, useEffect } from "react";
 import { Furniture } from "@/types/furniture";
 import { Constants as C } from "@/utils/constants";
 import Image from "next/image";
+import { BtnPanel } from "@/components/panel/BtnPanel";
 
 export default function Home() {
   const [furnitureData, setFurnitureData] = useState<Furniture[] | null>(null);
@@ -96,42 +97,56 @@ export default function Home() {
 
             </div>
           </div>
-
+          
+          {/* Panel */}
           <div
-            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative px-2"
+            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative px-2 flex flex-col items-center gap-5"
             style={{
               background: C.BG_PANEL_FURNITURE,
               borderColor: C.BORDER_PANEL_FURNITURE              
             }}
           >
-            {/* Linea del panel */}
-            <div className="absolute h-1.5 w-16 left-1/2 right-1/2 -translate-x-1/2 top-5 rounded-full border border-black/10"
-              style={{
-                background: C.PANEL_LINE,
-              }}
-            />
 
             {/* Botones */}
-            <div className="w-full mt-10 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
+            <div className="w-full mt-5 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
               {
                 furnitureData 
                 ? furnitureData[0].btns.map(
                   (btn, index) => (
-                    <button className={`h-8 w-fit px-2 border rounded-md text-sm ${index != 0 ? "border-black/15" : ''}`}
-                      style={{
-                        color: index == 0 ? "white" : C.TEXT,
-                        background: index == 0 ? C.PANEL_BTN_ACTIVE : C.PANEL_BTN_INACTIVE,
-                      }}
-                    >
-                      {btn.label}
-                    </button>
+                    <BtnPanel key={index} active={index == 0} label={btn.label}/>
                   )
                 )
-                : <div></div>
+                : <div key={1}></div>
               }
 
             </div>
-            <div></div>
+
+            {/* Furniture */}
+            <div className="w-full h-38 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
+              {
+                furnitureData
+                ? furnitureData[2].btns[1].furniture.map(
+                  (furniture, index) => (
+                    <div key={index} className="h-16 w-16 border rounded-lg"
+                      style={{
+                        background: C.BG_FURNITURE_SQUARE,
+                        borderColor: C.BORDER_FURNITURE_SQUARE
+                      }}
+                    >
+                      <Image 
+                        key={index}
+                        alt="Furniture"
+                        src={furniture}
+                        width={120}
+                        height={120}
+                        className="w-full h-full object-contain pixel-art -translate-y-3"
+                      />
+                    </div>
+                  )
+                )
+                : <div key={1}></div>
+              }
+            </div>
           </div>
         </div>
       )}
