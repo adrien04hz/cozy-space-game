@@ -21,12 +21,14 @@ export default function Home() {
     <AppBar/>
 
     <main className="
-    flex-1
-    flex
-    justify-center
-    items-center
-    bg-[#1b1a1a]
-    overflow-hidden
+      flex-1
+      md:pb-30
+
+      flex
+      justify-center
+      items-center
+      overflow-hidden
+      bg-[#1b1a1a]
     ">
       <Room/>
     </main>

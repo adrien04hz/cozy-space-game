@@ -1,13 +1,39 @@
+"use client";
 import { Furniture } from "@/types/furniture";
 import Image from "next/image";
+import { Constants as C } from "@/utils/constans";
 
 interface Props {
     furnitures: Furniture[];
 }
 
 export default function BottomNavBar ({furnitures} : Props) {
+
     return (
-        <div className="max-w-screen h-30 bg-amber-300 flex items-center justify-center overflow-hidden">
+        <div 
+            className={`
+                fixed
+                bottom-0
+                left-0
+
+                w-full
+                h-24
+                md:h-30
+
+                min-h-20
+
+                z-50
+
+                flex
+                items-center
+                justify-center
+            `}
+
+            style={{
+                background: C.BG_NAV,
+            }}
+        
+        >
             {
                 furnitures.map(
                     (furniture) => (
@@ -25,7 +51,7 @@ export default function BottomNavBar ({furnitures} : Props) {
                                         translateY(-${furniture.offset}%)
                                         scale(${furniture.scale
                                             ? furniture.scale / 100
-                                            : 1.4
+                                            : 1.1
                                         })
                                     `,
                                 }}

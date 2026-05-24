@@ -12,6 +12,7 @@ export default function Room() {
                 relative
                 w-[90vw]
                 max-w-125
+                max-h-[70vh]
                 aspect-square
             ">
                 <Image

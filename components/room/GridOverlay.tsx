@@ -195,7 +195,7 @@ export default function GridOverlay() {
                     top-[81%]
                     -translate-x-1/2
                     -translate-y-1/2
-                    scale-75
+                    scale-70
                     md:scale-100
                     rotate-[-0.2deg]
                 "

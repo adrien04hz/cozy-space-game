@@ -21,7 +21,7 @@ export default function RootLayout({
     <html
       lang="en"
     >
-      <body className={`h-screen max-h-screen flex flex-col ${plusJakarta.variable}`}>
+      <body className={`min-h-screen flex flex-col ${plusJakarta.variable}`}>
         {children}
       </body>
     </html>
