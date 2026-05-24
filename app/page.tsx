@@ -49,7 +49,7 @@ export default function Home() {
           <div className="w-full flex items-center justify-between px-2">
 
             <div className="flex items-center justify-center overflow-hidden w-fit">
-              <button className="rounded-full h-12 w-12 overflow-hidden"
+              <button className="rounded-full h-10 w-10 overflow-hidden"
                 style={{
                   background: C.BTN_CHECK
                 }}
@@ -66,7 +66,7 @@ export default function Home() {
 
             <div className="flex items-center justify-center gap-2 w-fit">
 
-              <button className="rounded-full h-12 w-12 overflow-hidden"
+              <button className="rounded-full h-10 w-10 overflow-hidden"
                 style={{
                   background: C.BTN_ROTATE
                 }}
@@ -80,7 +80,7 @@ export default function Home() {
                 />
               </button>
 
-              <button className="rounded-full h-12 w-12 overflow-hidden"
+              <button className="rounded-full h-10 w-10 overflow-hidden"
                 style={{
                   background: C.BTN_DELETE
                 }}
