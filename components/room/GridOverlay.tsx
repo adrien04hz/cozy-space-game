@@ -296,7 +296,6 @@ export default function GridOverlay({
                                     flex
                                     flex-col
                                     gap-2
-                                    border
                                 "
                                 style={{
                                     left:
@@ -343,6 +342,21 @@ export default function GridOverlay({
                                     <Image 
                                     alt="Icono"
                                     src={"/assets/btnIcons/rotate.png"}
+                                    width={512}
+                                    height={512}
+                                    className="object-contain w-full h-full scale-70"
+                                    />
+                                </button>
+
+                                {/* Remove */}
+                                <button className="rounded-full h-10 w-10 overflow-hidden"
+                                    style={{
+                                    background: C.BTN_DELETE
+                                    }}
+                                >
+                                    <Image 
+                                    alt="Icono"
+                                    src={"/assets/btnIcons/delete.png"}
                                     width={512}
                                     height={512}
                                     className="object-contain w-full h-full scale-70"

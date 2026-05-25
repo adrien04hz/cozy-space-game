@@ -68,60 +68,9 @@ export default function Home() {
 
       {debug && (      
         <div className="w-full h-auto flex flex-col items-center gap-3">
-          <div className="w-full flex items-center justify-between px-2">
-
-            <div className="flex items-center justify-center overflow-hidden w-fit">
-              <button className="rounded-full h-10 w-10 overflow-hidden"
-                style={{
-                  background: C.BTN_CHECK
-                }}
-              >
-                <Image 
-                  alt="Icono"
-                  src={"/assets/btnIcons/check.png"}
-                  width={512}
-                  height={512}
-                  className="object-contain w-full h-full scale-150"
-                />
-              </button>
-            </div>
-
-            <div className="flex items-center justify-center gap-2 w-fit">
-
-              <button className="rounded-full h-10 w-10 overflow-hidden"
-                style={{
-                  background: C.BTN_ROTATE
-                }}
-              >
-                <Image 
-                  alt="Icono"
-                  src={"/assets/btnIcons/rotate.png"}
-                  width={512}
-                  height={512}
-                  className="object-contain w-full h-full scale-70"
-                />
-              </button>
-
-              <button className="rounded-full h-10 w-10 overflow-hidden"
-                style={{
-                  background: C.BTN_DELETE
-                }}
-              >
-                <Image 
-                  alt="Icono"
-                  src={"/assets/btnIcons/delete.png"}
-                  width={512}
-                  height={512}
-                  className="object-contain w-full h-full scale-70"
-                />
-              </button>
-
-            </div>
-          </div>
-          
           {/* Panel */}
           <div
-            className="h-60 w-full border rounded-tr-2xl rounded-tl-2xl relative px-2 flex flex-col items-center gap-5"
+            className="h-70 w-full border rounded-tr-2xl rounded-tl-2xl relative px-2 flex flex-col items-center gap-5"
             style={{
               background: C.BG_PANEL_FURNITURE,
               borderColor: C.BORDER_PANEL_FURNITURE              
@@ -129,7 +78,7 @@ export default function Home() {
           >
 
             {/* Botones */}
-            <div className="w-full mt-5 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
+            <div className="w-full mt-6 h-fit flex items-center gap-2 overflow-auto justify-start px-2">
               {
                 furnitureData 
                 ? furnitureData[selectedId - 1].btns.map(
@@ -149,7 +98,7 @@ export default function Home() {
             </div>
 
             {/* Furniture */}
-            <div className="w-full h-38 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
+            <div className="w-full h-48 grid grid-cols-4 md:grid-cols-13 overflow-auto gap-3 justify-items-center">
               {
                 furnitureData
                 ? furnitureData[selectedId - 1].btns[selectedFurnitureId].furniture.map(
