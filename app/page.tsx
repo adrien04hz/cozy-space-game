@@ -3,7 +3,7 @@ import Room from "@/components/room/Room";
 import AppBar from "@/components/appbar/AppBar";
 import BottomNavBar from "@/components/navbar/BottomNavbar";
 import { useState, useEffect } from "react";
-import { Furniture } from "@/types/furniture";
+import { Furniture, FurnitureItem } from "@/types/furniture";
 import { Constants as C } from "@/utils/constants";
 import Image from "next/image";
 import { BtnPanel } from "@/components/panel/BtnPanel";
@@ -15,20 +15,13 @@ export default function Home() {
   const [selectedId, setSelectedId] = useState<number>(1);
   const [selectedFurnitureId, setSelectedFurnitureId] = useState<number>(0);
 
-  const [placingFurniture, setPlacingFurniture] = useState<string | null>(null);
+  const [placingFurniture, setPlacingFurniture] = useState<FurnitureItem | null>(null);
 
   const selectId = (id:number) => {
     setSelectedId(id);
     setSelectedFurnitureId(0);
   }
 
-  const selectFurniture = (id:number) => {
-    setSelectedFurnitureId(id);
-  }
-
-  const placingFurnitureSet = (placing : string | null) => {
-    setPlacingFurniture(placing);
-  }
 
   useEffect(() => {
       fetch("/data/furniture.json")
@@ -63,7 +56,7 @@ export default function Home() {
     >
       <Room
         placingFurniture={placingFurniture}
-        setPlacingFurniture={placingFurnitureSet}
+        setPlacingFurniture={setPlacingFurniture}
       />
 
       {debug && (      
@@ -88,7 +81,7 @@ export default function Home() {
                       active={selectedFurnitureId == index}
                       label={btn.label}
                       index={index}
-                      setFurniture={selectFurniture}
+                      setFurniture={setSelectedFurnitureId}
                     />
                   )
                 )

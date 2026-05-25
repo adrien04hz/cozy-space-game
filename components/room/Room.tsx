@@ -3,13 +3,14 @@
 import Image from "next/image";
 import GridOverlay from "./GridOverlay";
 import { useRef, useState, useEffect } from "react";
+import { FurnitureItem } from "@/types/furniture";
 
 export default function Room({
     placingFurniture,
     setPlacingFurniture,
 } : {
-    placingFurniture: string | null;
-    setPlacingFurniture: (placing: string | null) => void;
+    placingFurniture: FurnitureItem | null;
+    setPlacingFurniture: (placing: FurnitureItem | null) => void;
 }) {
     const roomRef = useRef<HTMLDivElement>(null);
     const [worldScale, setWorldScale] = useState(1);
