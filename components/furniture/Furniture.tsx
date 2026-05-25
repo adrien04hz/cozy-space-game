@@ -15,6 +15,7 @@ type FurnitureProps = {
     src: string | null;
     offsetX?: number;
     offsetY?: number;
+    offsetXFlipped?: number;
 };
 
 export default function Furniture({
@@ -28,6 +29,7 @@ export default function Furniture({
     src,
     offsetX,
     offsetY,
+    offsetXFlipped
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -51,7 +53,11 @@ export default function Furniture({
             <div
                 style={{
                     transform: `
-                        translateX(${offsetX ?? -30}px)
+                        translateX(${
+                            isFlipped
+                                ? offsetXFlipped ?? offsetX ?? -30
+                                : offsetX ?? -30
+                        }px)
                         translateY(${offsetY ?? -88}px)
                         scaleX(${isFlipped ? -1 : 1})
                     `,

@@ -21,4 +21,5 @@ export interface FurnitureItem {
 
     offsetX?: number;
     offsetY?: number;
+    offsetXFlipped?: number;
 }
