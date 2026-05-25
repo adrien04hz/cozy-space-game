@@ -710,32 +710,50 @@
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_1.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     },
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_2.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     },
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_3.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     },
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_4.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     },
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_5.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     },
                     {
                         "src": "/assets/furniture/Escritorios/Escritorio_6.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -40,
+                        "offsetY": -150,
+                        "offsetXFlipped": -95
                     }
                 ]
             },
@@ -747,22 +765,34 @@
                     {
                         "src": "/assets/furniture/Estantes/Estante_1.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -50,
+                        "offsetY": -170,
+                        "offsetXFlipped": -85
                     },
                     {
                         "src": "/assets/furniture/Estantes/Estante_2.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -170,
+                        "offsetXFlipped": -50
                     },
                     {
                         "src": "/assets/furniture/Estantes/Estante_3.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -35,
+                        "offsetY": -150,
+                        "offsetXFlipped": -100
                     },
                     {
                         "src": "/assets/furniture/Estantes/Estante_4.png",
                         "width": 3,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -35,
+                        "offsetY": -150,
+                        "offsetXFlipped": -100
                     }
                 ]
             }
@@ -782,42 +812,66 @@
                     {
                         "src": "/assets/furniture/Plantas/Planta_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_6.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Plantas/Planta_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -829,67 +883,106 @@
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_1.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -80,
+                        "offsetY": -165,
+                        "offsetXFlipped": -50
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_2.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -80,
+                        "offsetY": -165,
+                        "offsetXFlipped": -50
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_3.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -80,
+                        "offsetY": -165,
+                        "offsetXFlipped": -50
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_4.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -80,
+                        "offsetY": -165,
+                        "offsetXFlipped": -50
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_6.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_9.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_10.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_11.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_12.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cuadros/Cuadro_13.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -901,27 +994,42 @@
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_1.png",
                         "width": 1,
-                        "height": 4
+                        "height": 4,
+                        "offsetX": -120,
+                        "offsetY": -140,
+                        "offsetXFlipped": -20
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -933,22 +1041,34 @@
                     {
                         "src": "/assets/furniture/Tazas/Taza_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             }
@@ -967,7 +1087,10 @@
                     {
                         "src": "/assets/furniture/Television/Television.png",
                         "width": 4,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -20,
+                        "offsetY": -150,
+                        "offsetXFlipped": -110
                     }
                 ]
             },
@@ -979,12 +1102,18 @@
                     {
                         "src": "/assets/furniture/Laptops/Laptop_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Laptops/Laptop_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -996,22 +1125,34 @@
                     {
                         "src": "/assets/furniture/Libros/Libros_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_5.png",
@@ -1021,17 +1162,26 @@
                     {
                         "src": "/assets/furniture/Libros/Libros_6.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Libros/Libros_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     }
                 ]
             }
@@ -1051,27 +1201,42 @@
                     {
                         "src": "/assets/furniture/Peluches/Peluche_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Peluches/Peluche_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Peluches/Peluche_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Peluches/Peluche_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Peluches/Peluche_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -1083,12 +1248,18 @@
                     {
                         "src": "/assets/furniture/Mascotas/Mascota_1.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -80,
+                        "offsetY": -175,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Mascotas/Mascota_2.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -50,
+                        "offsetY": -165,
+                        "offsetXFlipped": -85
                     }
                 ]
             }
