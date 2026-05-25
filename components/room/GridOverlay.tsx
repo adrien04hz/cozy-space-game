@@ -101,7 +101,7 @@ export default function GridOverlay({
                     editingFurnitureId
                 )
                     return false;
-                    
+
                 const tiles =
                     getFurnitureTiles(
                         furniture.x,
@@ -230,7 +230,22 @@ export default function GridOverlay({
 
         }
 
-    };  
+    }; 
+
+    useEffect(() => {
+
+        if (
+            placingFurniture &&
+            !editingFurnitureId
+        ) {
+
+            setHoveredTile(null);
+
+            setIsFlipped(false);
+
+        }
+
+    }, [placingFurniture]);
 
     useEffect(() => {
 

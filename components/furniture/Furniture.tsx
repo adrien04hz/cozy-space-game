@@ -80,8 +80,6 @@ export default function Furniture({
                         w-8
                         h-5
                         pointer-events-auto
-                        border
-                        border-white
                         hover:cursor-pointer
                     "
 
