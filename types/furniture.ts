@@ -9,5 +9,18 @@ export interface Furniture {
 export interface Btn {
     id:        string;
     label:     string;
-    furniture: string[];
+    furniture: FurnitureItem[];
+}
+
+export interface FurnitureItem {
+
+    src: string;
+
+    width: number;
+    height: number;
+
+    offsetY?: number;
+
+    scale?: number;
+
 }
