@@ -29,6 +29,8 @@ export default function GridOverlay({
     const [isFlipped, setIsFlipped] = useState(false);
     const [selectedFurnitureId, setSelectedFurnitureId] = useState<string | null>(null);
 
+    const [editingFurnitureId, setEditingFurnitureId] = useState<string | null>(null);
+
     const furnitureWidth =
         !isFlipped
             ? placingFurniture?.width
@@ -94,7 +96,12 @@ export default function GridOverlay({
     ) => {
         return placedFurniture.some(
             (furniture) => {
-
+                if (
+                    furniture.id ===
+                    editingFurnitureId
+                )
+                    return false;
+                    
                 const tiles =
                     getFurnitureTiles(
                         furniture.x,
@@ -142,28 +149,51 @@ export default function GridOverlay({
         if (!isPlacementValid)
             return;
 
-        setPlacedFurniture((prev) => [
-            ...prev,
-            {
-                x: hoveredCoords[1],
-                y: hoveredCoords[0],
+        setPlacedFurniture((prev) => {
 
-                id: Math.random().toString(),
+            const filtered =
+                prev.filter(
+                    (furniture) =>
+                        furniture.id !==
+                        editingFurnitureId
+                );
 
-                isFlipped,
+            return [
+                ...filtered,
+                {
+                    x: hoveredCoords[1],
+                    y: hoveredCoords[0],
 
-                width: placingFurniture.width,
-                height: placingFurniture.height,
+                    id:
+                        editingFurnitureId ??
+                        Math.random().toString(),
 
-                src: placingFurniture.src,
+                    isFlipped,
 
-                offsetX: placingFurniture.offsetX,
-                offsetY: placingFurniture.offsetY,
-                offsetXFlipped: placingFurniture.offsetXFlipped
-            },
-        ]);
+                    width:
+                        placingFurniture.width,
+
+                    height:
+                        placingFurniture.height,
+
+                    src:
+                        placingFurniture.src,
+
+                    offsetX:
+                        placingFurniture.offsetX,
+
+                    offsetY:
+                        placingFurniture.offsetY,
+
+                    offsetXFlipped:
+                        placingFurniture.offsetXFlipped,
+                },
+            ];
+
+        });
 
         setPlacingFurniture(null);
+        setEditingFurnitureId(null);
 
     };
     
@@ -288,7 +318,7 @@ export default function GridOverlay({
                     }}
                     onPointerMove={handlePointerMove}
                 >
-                    
+
                     {
                         placingFurniture && (
                             <motion.div
@@ -398,8 +428,16 @@ export default function GridOverlay({
 
                                     onClick={() => {
 
-                                        setPlacingFurniture(null);
+                                        setPlacedFurniture((prev) =>
+                                            prev.filter(
+                                                (furniture) =>
+                                                    furniture.id !==
+                                                    editingFurnitureId
+                                            )
+                                        );
 
+                                        setPlacingFurniture(null);
+                                        setEditingFurnitureId(null);
                                         setSelectedFurnitureId(null);
 
                                     }}
@@ -420,7 +458,9 @@ export default function GridOverlay({
 
 
                     {
-                        placedFurniture.map((furniture) => (
+                        placedFurniture.map((furniture) => {
+                            if (furniture.id === editingFurnitureId) return null;
+                            return (
                             <Furniture
                                 src={furniture.src}
                                 key={furniture.id}
@@ -460,11 +500,8 @@ export default function GridOverlay({
                                         furniture.isFlipped
                                     );
 
-                                    setPlacedFurniture((prev) =>
-                                        prev.filter(
-                                            (f) =>
-                                                f.id !== furniture.id
-                                        )
+                                    setEditingFurnitureId(
+                                        furniture.id
                                     );
 
                                 }}
@@ -472,8 +509,8 @@ export default function GridOverlay({
                                 selected={
                                     selectedFurnitureId === furniture.id
                                 }
-                            />
-                        ))
+                            /> );
+                        })
                     }
                 </div>
             </div>
