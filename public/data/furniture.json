@@ -1105,8 +1105,8 @@
                         "width": 1,
                         "height": 4,
                         "offsetX": -120,
-                        "offsetY": -140,
-                        "offsetXFlipped": -20,
+                        "offsetY": -260,
+                        "offsetXFlipped": -5,
                         "placementType": "free"
                     },
                     {
@@ -1122,27 +1122,27 @@
                         "src": "/assets/furniture/Lamparas/Lampara_3.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_4.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Lamparas/Lampara_5.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     }
                 ]
@@ -1156,36 +1156,36 @@
                         "src": "/assets/furniture/Tazas/Taza_1.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_2.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_3.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Tazas/Taza_4.png",
                         "width": 1,
                         "height": 1,
-                        "offsetX": -65,
-                        "offsetY": -185,
-                        "offsetXFlipped": -65,
+                        "offsetX": -85,
+                        "offsetY": -225,
+                        "offsetXFlipped": -85,
                         "placementType": "free"
                     }
                 ]
@@ -1206,9 +1206,9 @@
                         "src": "/assets/furniture/Television/Television.png",
                         "width": 4,
                         "height": 1,
-                        "offsetX": -20,
-                        "offsetY": -150,
-                        "offsetXFlipped": -110,
+                        "offsetX": -5,
+                        "offsetY": -220,
+                        "offsetXFlipped": -150,
                         "placementType": "free"
                     }
                 ]
@@ -1223,7 +1223,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1232,7 +1232,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     }
@@ -1248,7 +1248,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1257,7 +1257,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1266,7 +1266,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1275,7 +1275,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1289,7 +1289,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1298,7 +1298,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1307,7 +1307,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -175,
+                        "offsetY": -210,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     }
@@ -1331,7 +1331,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -185,
+                        "offsetY": -215,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1340,7 +1340,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -185,
+                        "offsetY": -215,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1349,7 +1349,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -185,
+                        "offsetY": -215,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1358,7 +1358,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -185,
+                        "offsetY": -215,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     },
@@ -1367,7 +1367,7 @@
                         "width": 1,
                         "height": 1,
                         "offsetX": -65,
-                        "offsetY": -185,
+                        "offsetY": -215,
                         "offsetXFlipped": -65,
                         "placementType": "free"
                     }
