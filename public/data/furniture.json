@@ -234,52 +234,82 @@
                     {
                         "src": "/assets/furniture/Mesas/Mesa_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_6.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_9.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Mesas/Mesa_10.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -291,52 +321,82 @@
                     {
                         "src": "/assets/furniture/Sillones/Sillon_1.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_2.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_3.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_4.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_5.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_6.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -150,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_9.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillones/Sillon_10.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -348,42 +408,66 @@
                     {
                         "src": "/assets/furniture/Sillas/Silla_1.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_2.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_3.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_4.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_5.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_6.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_7.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Sillas/Silla_8.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -185,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
@@ -395,142 +479,226 @@
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_1A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_1B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_1C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_1D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_2A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_2B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_2C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_2D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_3A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_3B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_3C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_3D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_4A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_4B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_4C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_4D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_5A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_5B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_5C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_5D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_6A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_6B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_6C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_6D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_7A.png",
                         "width": 1,
-                        "height": 3
+                        "height": 3,
+                        "offsetX": -100,
+                        "offsetY": -155,
+                        "offsetXFlipped": -35
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_7B.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_7C.png",
                         "width": 1,
-                        "height": 2
+                        "height": 2,
+                        "offsetX": -85,
+                        "offsetY": -165,
+                        "offsetXFlipped": -45
                     },
                     {
                         "src": "/assets/furniture/Cajoneras/Cajonera_7D.png",
                         "width": 1,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -65,
+                        "offsetY": -175,
+                        "offsetXFlipped": -65
                     }
                 ]
             },
