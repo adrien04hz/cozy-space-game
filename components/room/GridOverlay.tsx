@@ -28,7 +28,7 @@ export default function GridOverlay({
     const furnitureWidth = !isFlipped ? 2 : 1;
     const furnitureHeight = !isFlipped ? 1 : 2;
 
-    const footprintTiles = hoveredCoords
+    const footprintTiles = hoveredCoords && placingFurniture
         ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth, furnitureHeight)
         : [];
 

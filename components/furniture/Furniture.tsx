@@ -48,10 +48,10 @@ export default function Furniture({
                 className={`
                     ${isFlipped 
                         ? "translate-x-[-52%] md:translate-x-[-42.2%]"
-                        : "translate-x-[-38%] md:translate-x-[-26.5%]"
+                        : "translate-x-[-28%] md:translate-x-[-26.5%]"
                     }
                     
-                    translate-y-[-115%]
+                    translate-y-[-83%]
                     md:translate-y-[-82%]
                 `}
 

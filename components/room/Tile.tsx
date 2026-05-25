@@ -30,7 +30,7 @@ export default function Tile({
       width="64"
       height="24"
 
-      onPointerMove={onHover}
+      onPointerEnter={onHover}
       onClick={onClick}
     >
       <polygon
