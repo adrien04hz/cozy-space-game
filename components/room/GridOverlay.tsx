@@ -394,6 +394,8 @@ export default function GridOverlay({
                                 isFlipped={furniture.isFlipped}
                                 worldScale={worldScale}
                                 interactive
+                                offsetX={furniture.offsetX}
+                                offsetY={furniture.offsetY}
 
                                 onClick={() => {
                                     setSelectedFurnitureId(

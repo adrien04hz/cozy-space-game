@@ -11,49 +11,65 @@
                     {
                         "src": "/assets/furniture/Camas/Cama_1.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
                     
                     {
                         "src": "/assets/furniture/Camas/Cama_2.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_3.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_4.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_5.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_6.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_7.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     },
 
                     {
                         "src": "/assets/furniture/Camas/Cama_8.png",
                         "width": 2,
-                        "height": 1
+                        "height": 1,
+                        "offsetX": -55,
+                        "offsetY": -165
                     }
                 ]
             },
