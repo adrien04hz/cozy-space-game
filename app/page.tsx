@@ -15,6 +15,8 @@ export default function Home() {
   const [selectedId, setSelectedId] = useState<number>(1);
   const [selectedFurnitureId, setSelectedFurnitureId] = useState<number>(0);
 
+  const [placingFurniture, setPlacingFurniture] = useState<string | null>(null);
+
   const selectId = (id:number) => {
     setSelectedId(id);
     setSelectedFurnitureId(0);
@@ -55,7 +57,9 @@ export default function Home() {
       }}
     
     >
-      <Room/>
+      <Room
+        placingFurniture={placingFurniture}
+      />
 
       {debug && (      
         <div className="w-full h-auto flex flex-col items-center gap-3">
@@ -150,6 +154,14 @@ export default function Home() {
                         background: C.BG_FURNITURE_SQUARE,
                         borderColor: C.BORDER_FURNITURE_SQUARE
                       }}
+
+                      onClick={
+                        () => {
+                          setPlacingFurniture(
+                            furniture
+                          );
+                        }
+                      }
                     >
                       <Image 
                         key={index}
