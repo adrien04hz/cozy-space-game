@@ -60,6 +60,8 @@ export default function GridOverlay({
 
         freeX?: number;
         freeY?: number;
+
+        freeOffsetY?: number;
     }[]>([]);
 
     const isTileOccupied = (
@@ -168,6 +170,8 @@ export default function GridOverlay({
 
                     freeY:
                         hoveredCoords[0],
+
+                    freeOffsetY: placingFurniture.freeOffsetY,
                 },
             ];
 
@@ -354,6 +358,7 @@ export default function GridOverlay({
                                 offsetX={placingFurniture.offsetX}
                                 offsetY={placingFurniture.offsetY}
                                 offsetXFlipped={placingFurniture.offsetXFlipped}
+                                freeOffsetY={placingFurniture.freeOffsetY}
                             />
 
 
@@ -460,6 +465,7 @@ export default function GridOverlay({
                             return (
                             <Furniture
                                 src={furniture.src}
+                                freeOffsetY={furniture.freeOffsetY}
                                 key={furniture.id}
                                 gridX={furniture.x}
                                 gridY={furniture.y}
