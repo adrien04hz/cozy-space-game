@@ -3,7 +3,6 @@ type TileProps = {
   x: number;
   y: number;
   hovered: boolean;
-  onClick: () => void;
   previewed?: boolean;
   invalid?: boolean;
 };
@@ -12,7 +11,6 @@ export default function Tile({
   x,
   y,
   hovered,
-  onClick,
   previewed,
   invalid
 }: TileProps) {
@@ -27,8 +25,6 @@ export default function Tile({
       }}
       width="64"
       height="24"
-
-      onClick={onClick}
     >
       <polygon
         points="32,0 64,12 32,24 0,12"

@@ -117,6 +117,39 @@ export default function GridOverlay({
             );
         });
 
+    const confirmPlacement = () => {
+
+        if (!placingFurniture)
+            return;
+
+        if (!hoveredCoords)
+            return;
+
+        if (!isPlacementValid)
+            return;
+
+        setPlacedFurniture((prev) => [
+            ...prev,
+            {
+                x: hoveredCoords[1],
+                y: hoveredCoords[0],
+
+                id: Math.random().toString(),
+
+                isFlipped,
+
+                width: furnitureWidth,
+                height: furnitureHeight,
+
+                src: placingFurniture,
+            },
+        ]);
+
+        setPlacingFurniture(null);
+
+    };
+    
+
     const handlePointerMove = (
         e: React.PointerEvent<HTMLDivElement>
     ) => {
@@ -193,25 +226,7 @@ export default function GridOverlay({
                     x={screenX}
                     y={screenY}
                     hovered={hoveredTile == tileId}
-                    onClick={() => {
-                        if (!placingFurniture) return;
-                        if (!canPlaceFurniture(col, row)) return;
 
-                        setPlacedFurniture((prev) => [
-                            ...prev,
-                            {
-                                x: col,
-                                y: row,
-                                id: Math.random().toString(),
-                                isFlipped: isFlipped,
-                                width: furnitureWidth,
-                                height: furnitureHeight,
-                                src: placingFurniture ?? "/assets/furniture/Camas/Cama_1.png"
-                            },
-                        ]);
-
-                        setPlacingFurniture(null);
-                    }}
                     previewed={
                         footprintTiles.some(
                             (tile) =>
