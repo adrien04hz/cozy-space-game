@@ -151,8 +151,8 @@ export default function GridOverlay({
 
                 isFlipped,
 
-                width: furnitureWidth ?? 1,
-                height: furnitureHeight ?? 1,
+                width: placingFurniture.width,
+                height: placingFurniture.height,
 
                 src: placingFurniture.src,
 
@@ -369,7 +369,15 @@ export default function GridOverlay({
                                 {/* Remove */}
                                 <button className="rounded-full h-10 w-10 overflow-hidden"
                                     style={{
-                                    background: C.BTN_DELETE
+                                        background: C.BTN_DELETE
+                                    }}
+
+                                    onClick={() => {
+
+                                        setPlacingFurniture(null);
+
+                                        setSelectedFurnitureId(null);
+
                                     }}
                                 >
                                     <Image 
@@ -402,9 +410,35 @@ export default function GridOverlay({
                                 offsetXFlipped={furniture.offsetXFlipped}
 
                                 onClick={() => {
+
                                     setSelectedFurnitureId(
                                         furniture.id
                                     );
+
+                                    setPlacingFurniture({
+                                        src: furniture.src,
+
+                                        width: furniture.width,
+                                        height: furniture.height,
+
+                                        offsetX: furniture.offsetX,
+                                        offsetY: furniture.offsetY,
+
+                                        offsetXFlipped:
+                                            furniture.offsetXFlipped,
+                                    });
+
+                                    setIsFlipped(
+                                        furniture.isFlipped
+                                    );
+
+                                    setPlacedFurniture((prev) =>
+                                        prev.filter(
+                                            (f) =>
+                                                f.id !== furniture.id
+                                        )
+                                    );
+
                                 }}
 
                                 selected={
