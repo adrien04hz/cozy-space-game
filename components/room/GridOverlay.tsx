@@ -11,9 +11,13 @@ const TILE_WIDTH = 64;
 const TILE_HEIGHT = 24;
 
 export default function GridOverlay({
-    worldScale
+    worldScale,
+    placingFurniture,
+    setPlacingFurniture,
 } : {
     worldScale: number,
+    placingFurniture: string | null;
+    setPlacingFurniture: (placing : string | null) => void
 }) {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
@@ -35,6 +39,7 @@ export default function GridOverlay({
         isFlipped: boolean;
         width: number;
         height: number;
+        src: string;
     }[]>([]);
 
     const canPlaceFurniture = (
@@ -157,6 +162,7 @@ export default function GridOverlay({
                     onHover={() => setHoveredTile(tileId)}
                     onLeave={() => setHoveredTile(null)}
                     onClick={() => {
+                        if (!placingFurniture) return;
                         if (!canPlaceFurniture(col, row)) return;
 
                         setPlacedFurniture((prev) => [
@@ -167,9 +173,12 @@ export default function GridOverlay({
                                 id: crypto.randomUUID(),
                                 isFlipped: isFlipped,
                                 width: furnitureWidth,
-                                height: furnitureHeight
+                                height: furnitureHeight,
+                                src: placingFurniture ?? "/assets/furniture/Camas/Cama_1.png"
                             },
                         ]);
+
+                        setPlacingFurniture(null);
                     }}
                     previewed={
                         footprintTiles.some(
@@ -216,8 +225,10 @@ export default function GridOverlay({
                     {tiles}
 
                     {
-                        hoveredCoords && (
+                        hoveredCoords && 
+                        placingFurniture && (
                             <Furniture
+                                src={placingFurniture}
                                 gridX={hoveredCoords[1]}
                                 gridY={hoveredCoords[0]}
                                 preview
@@ -231,6 +242,7 @@ export default function GridOverlay({
                     {
                         placedFurniture.map((furniture) => (
                             <Furniture
+                                src={furniture.src}
                                 key={furniture.id}
                                 gridX={furniture.x}
                                 gridY={furniture.y}

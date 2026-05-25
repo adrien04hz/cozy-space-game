@@ -26,6 +26,10 @@ export default function Home() {
     setSelectedFurnitureId(id);
   }
 
+  const placingFurnitureSet = (placing : string | null) => {
+    setPlacingFurniture(placing);
+  }
+
   useEffect(() => {
       fetch("/data/furniture.json")
           .then((res) => res.json())
@@ -59,6 +63,7 @@ export default function Home() {
     >
       <Room
         placingFurniture={placingFurniture}
+        setPlacingFurniture={placingFurnitureSet}
       />
 
       {debug && (      

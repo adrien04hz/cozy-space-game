@@ -5,9 +5,11 @@ import GridOverlay from "./GridOverlay";
 import { useRef, useState, useEffect } from "react";
 
 export default function Room({
-    placingFurniture
+    placingFurniture,
+    setPlacingFurniture,
 } : {
     placingFurniture: string | null;
+    setPlacingFurniture: (placing: string | null) => void;
 }) {
     const roomRef = useRef<HTMLDivElement>(null);
     const [worldScale, setWorldScale] = useState(1);
@@ -72,6 +74,7 @@ export default function Room({
                 <GridOverlay
                     worldScale={worldScale}
                     placingFurniture={placingFurniture}
+                    setPlacingFurniture={setPlacingFurniture}
                 />
 
             </div>

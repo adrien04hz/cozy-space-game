@@ -12,6 +12,7 @@ type FurnitureProps = {
     onClick?: () => void;
     selected?: boolean;
     worldScale: number;
+    src: string | null;
 };
 
 export default function Furniture({
@@ -22,6 +23,7 @@ export default function Furniture({
     interactive,
     onClick,
     selected,
+    src
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -60,7 +62,7 @@ export default function Furniture({
                 }}
             >
                 <Image
-                    src="/assets/furniture/Camas/Cama_1.png"
+                    src={src ?? "/assets/furniture/Camas/Cama_1.png"}
                     alt="Bed"
                     width={200}
                     height={200}
