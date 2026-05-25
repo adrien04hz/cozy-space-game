@@ -22,4 +22,6 @@ export interface FurnitureItem {
     offsetX?: number;
     offsetY?: number;
     offsetXFlipped?: number;
+
+    placementType: "grid" | "free";
 }

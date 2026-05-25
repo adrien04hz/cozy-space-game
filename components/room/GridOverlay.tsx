@@ -41,7 +41,7 @@ export default function GridOverlay({
             ? placingFurniture?.height
             : placingFurniture?.width
 
-    const footprintTiles = hoveredCoords && placingFurniture
+    const footprintTiles = hoveredCoords && placingFurniture && placingFurniture.placementType === "grid"
         ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth ?? 1, furnitureHeight ?? 1)
         : [];
 
@@ -56,39 +56,11 @@ export default function GridOverlay({
         offsetX?: number;
         offsetY?: number;
         offsetXFlipped?: number;
+        placementType: "grid" | "free";
+
+        freeX?: number;
+        freeY?: number;
     }[]>([]);
-
-    const canPlaceFurniture = (
-        startX: number,
-        startY: number
-    ) => {
-
-        const tiles =
-            getFurnitureTiles(
-                startX,
-                startY,
-                furnitureWidth ?? 1,
-                furnitureHeight ?? 1
-            );
-
-        return tiles.every((tile) => {
-
-            const insideGrid =
-                tile.x >= 0 &&
-                tile.y >= 0 &&
-                tile.x < GRID_SIZE &&
-                tile.y < GRID_SIZE;
-
-            if (!insideGrid)
-                return false;
-
-            return !isTileOccupied(
-                tile.x,
-                tile.y
-            );
-        });
-
-    };
 
     const isTileOccupied = (
         x: number,
@@ -121,8 +93,8 @@ export default function GridOverlay({
     };
 
     const isPlacementValid =
+        placingFurniture?.placementType === "free" ? true :
         footprintTiles.every((tile) => {
-
             const insideGrid =
                 tile.x >= 0 &&
                 tile.y >= 0 &&
@@ -187,6 +159,15 @@ export default function GridOverlay({
 
                     offsetXFlipped:
                         placingFurniture.offsetXFlipped,
+                    
+                    placementType:
+                        placingFurniture.placementType,
+
+                    freeX:
+                        hoveredCoords[1],
+
+                    freeY:
+                        hoveredCoords[0],
                 },
             ];
 
@@ -335,7 +316,7 @@ export default function GridOverlay({
                 >
 
                     {
-                        placingFurniture && (
+                        placingFurniture && placingFurniture.placementType === "grid" && (
                             <motion.div
                                 initial={{
                                     opacity: 0
@@ -361,6 +342,7 @@ export default function GridOverlay({
                     {
                         hoveredCoords && 
                         placingFurniture && (
+                            
                             <>
                             <Furniture
                                 src={placingFurniture?.src}
@@ -509,6 +491,8 @@ export default function GridOverlay({
 
                                         offsetXFlipped:
                                             furniture.offsetXFlipped,
+
+                                        placementType: furniture.placementType
                                     });
 
                                     setIsFlipped(
