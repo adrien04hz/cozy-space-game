@@ -160,7 +160,6 @@ export default function GridOverlay({
                     y={screenY}
                     hovered={hoveredTile == tileId}
                     onHover={() => setHoveredTile(tileId)}
-                    onLeave={() => setHoveredTile(null)}
                     onClick={() => {
                         if (!placingFurniture) return;
                         if (!canPlaceFurniture(col, row)) return;
@@ -170,7 +169,7 @@ export default function GridOverlay({
                             {
                                 x: col,
                                 y: row,
-                                id: crypto.randomUUID(),
+                                id: Math.random().toString(),
                                 isFlipped: isFlipped,
                                 width: furnitureWidth,
                                 height: furnitureHeight,

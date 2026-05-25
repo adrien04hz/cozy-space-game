@@ -44,7 +44,7 @@ export default function BottomNavBar ({furnitures, index, setId} : Props) {
                 furnitures.map(
                     (furniture) => (
                         <div key={furniture.id} 
-                            className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center"
+                            className="w-15 md:w-20 md:h-20 h-15 relative flex items-center justify-center "
                             onClick={() => setId(furniture.id)}
                         >
                             { index == furniture.id && (
@@ -80,7 +80,7 @@ export default function BottomNavBar ({furnitures, index, setId} : Props) {
                                 src={furniture.icon}
                                 width={120}
                                 height={120}
-                                className="pixel-art object-contain z-50"
+                                className="pixel-art object-contain z-50 pointer-events-none"
                                 style={{
                                     transform: `
                                         translateY(-${furniture.offset}%)
