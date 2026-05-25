@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import Tile from "./Tile";
 import Furniture from "../furniture/Furniture";
-import { isoToScreen } from "@/lib/isometric";
+import { isoToScreen, screenToIso } from "@/lib/isometric";
 import { getFurnitureTiles } from "@/lib/furniture";
 
 const GRID_SIZE = 6;
@@ -116,6 +116,40 @@ export default function GridOverlay({
                 tile.y
             );
         });
+
+    const handlePointerMove = (
+        e: React.PointerEvent<HTMLDivElement>
+    ) => {
+
+        const rect =
+            e.currentTarget.getBoundingClientRect();
+
+        const localX =
+            (e.clientX - rect.left) / worldScale;
+
+        const localY =
+            (e.clientY - rect.top) / worldScale;
+
+        const { x, y } =
+            screenToIso(
+                localX -
+                ((GRID_SIZE * TILE_WIDTH) / 2) + 30,
+
+                localY
+            );
+
+        if (
+            x >= 0 &&
+            y >= 0 &&
+            x < GRID_SIZE &&
+            y < GRID_SIZE
+        ) {
+
+            setHoveredTile(`${y}-${x}`);
+
+        }
+
+    };  
 
     useEffect(() => {
 
