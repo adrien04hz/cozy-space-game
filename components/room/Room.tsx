@@ -15,10 +15,15 @@ export default function Room() {
             if (!roomRef.current)
                 return;
 
-            const width =
+            const roomWidth =
                 roomRef.current.offsetWidth;
 
-            setWorldScale(width / 300);
+            const floorWidth =
+                roomWidth * 0.967;
+
+            setWorldScale(
+                floorWidth / 480
+            );
         };
 
         updateScale();

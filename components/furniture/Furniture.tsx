@@ -11,6 +11,7 @@ type FurnitureProps = {
     interactive?: boolean;
     onClick?: () => void;
     selected?: boolean;
+    worldScale: number;
 };
 
 export default function Furniture({
@@ -20,7 +21,7 @@ export default function Furniture({
     isFlipped,
     interactive,
     onClick,
-    selected
+    selected,
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -31,8 +32,6 @@ export default function Furniture({
             className={`
                 absolute
                 z-10
-                scale-75
-                md:scale-100
                 origin-bottom
                 pointer-events-none
             `}
@@ -40,7 +39,7 @@ export default function Furniture({
             style={{
                 left: screenX,
                 top: screenY,
-                zIndex
+                zIndex,
             }}
         >
             <div

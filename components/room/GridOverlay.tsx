@@ -145,7 +145,7 @@ export default function GridOverlay({
     for (let row = 0; row < GRID_SIZE; row++) {
         for (let col = 0; col < GRID_SIZE; col++) {
             const tileId = `${row}-${col}`;
-            const { screenX, screenY } = isoToScreen(col, row, worldScale);
+            const { screenX, screenY } = isoToScreen(col, row);
 
             tiles.push(
                 <Tile 
@@ -205,7 +205,7 @@ export default function GridOverlay({
                         translate(-50%, -50%)
                         scale(${worldScale})
                         rotate(-0.2deg)
-                    `
+                    `,
                 }}
             >
                 <div
@@ -222,6 +222,7 @@ export default function GridOverlay({
                                 gridY={hoveredCoords[0]}
                                 preview
                                 isFlipped={isFlipped}
+                                worldScale={worldScale}
                             />
                         )
                     }
@@ -234,7 +235,7 @@ export default function GridOverlay({
                                 gridX={furniture.x}
                                 gridY={furniture.y}
                                 isFlipped={furniture.isFlipped}
-
+                                worldScale={worldScale}
                                 interactive
 
                                 onClick={() => {
