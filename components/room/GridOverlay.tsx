@@ -287,7 +287,9 @@ export default function GridOverlay({
                     }}
                     onPointerMove={handlePointerMove}
                 >
-                    {tiles}
+                    {
+                        placingFurniture && tiles
+                    }
 
                     {
                         hoveredCoords && 
