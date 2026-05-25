@@ -31,13 +31,13 @@ export default function Tile({
         fill={
             previewed
                 ? invalid
-                    ? "rgba(255,0,0,0.35)"
-                    : "rgba(0,255,100,0.35)"
+                    ? "rgba(255,90,90,0.28)"
+                    : "rgba(80,255,140,0.28)"
                 : hovered
-                    ? "rgba(255,255,255,0.2)"
+                    ? "rgba(255,255,255,0.10)"
                     : "transparent"
         }
-        stroke="red"
+        stroke="rgba(255,255,255,0.18)"
         strokeOpacity="0.9"
       />
     </svg>
