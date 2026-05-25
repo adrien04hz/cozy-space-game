@@ -3,7 +3,6 @@ type TileProps = {
   x: number;
   y: number;
   hovered: boolean;
-  onHover: () => void;
   onClick: () => void;
   previewed?: boolean;
   invalid?: boolean;
@@ -13,7 +12,6 @@ export default function Tile({
   x,
   y,
   hovered,
-  onHover,
   onClick,
   previewed,
   invalid
@@ -30,7 +28,6 @@ export default function Tile({
       width="64"
       height="24"
 
-      onPointerEnter={onHover}
       onClick={onClick}
     >
       <polygon

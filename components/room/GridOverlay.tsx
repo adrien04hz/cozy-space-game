@@ -193,7 +193,6 @@ export default function GridOverlay({
                     x={screenX}
                     y={screenY}
                     hovered={hoveredTile == tileId}
-                    onHover={() => setHoveredTile(tileId)}
                     onClick={() => {
                         if (!placingFurniture) return;
                         if (!canPlaceFurniture(col, row)) return;
@@ -254,6 +253,7 @@ export default function GridOverlay({
                     style={{
                         transform: `translateX(${((GRID_SIZE * TILE_WIDTH) / 2) - 30}px)`
                     }}
+                    onPointerMove={handlePointerMove}
                 >
                     {tiles}
 
