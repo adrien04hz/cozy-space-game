@@ -18,4 +18,7 @@ export interface FurnitureItem {
 
     width: number;
     height: number;
+
+    offsetX?: number;
+    offsetY?: number;
 }

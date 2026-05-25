@@ -50,6 +50,8 @@ export default function GridOverlay({
         width: number;
         height: number;
         src: string;
+        offsetX?: number;
+        offsetY?: number;
     }[]>([]);
 
     const canPlaceFurniture = (
@@ -152,6 +154,9 @@ export default function GridOverlay({
                 height: furnitureHeight ?? 1,
 
                 src: placingFurniture.src,
+
+                offsetX: placingFurniture.offsetX,
+                offsetY: placingFurniture.offsetY,
             },
         ]);
 
@@ -293,6 +298,8 @@ export default function GridOverlay({
                                 preview
                                 isFlipped={isFlipped}
                                 worldScale={worldScale}
+                                offsetX={placingFurniture.offsetX}
+                                offsetY={placingFurniture.offsetY}
                             />
 
 
@@ -340,7 +347,7 @@ export default function GridOverlay({
                                 {/* Rotate */}
                                 <button className="rounded-full h-10 w-10 overflow-hidden"
                                     style={{
-                                    background: C.BTN_ROTATE
+                                        background: C.BTN_ROTATE
                                     }}
 
                                     onClick={() =>
