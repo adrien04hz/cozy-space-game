@@ -4,7 +4,11 @@ import Image from "next/image";
 import GridOverlay from "./GridOverlay";
 import { useRef, useState, useEffect } from "react";
 
-export default function Room() {
+export default function Room({
+    placingFurniture
+} : {
+    placingFurniture: string | null;
+}) {
     const roomRef = useRef<HTMLDivElement>(null);
     const [worldScale, setWorldScale] = useState(1);
 
@@ -67,6 +71,7 @@ export default function Room() {
                 {/* Grid */}
                 <GridOverlay
                     worldScale={worldScale}
+                    placingFurniture={placingFurniture}
                 />
 
             </div>
