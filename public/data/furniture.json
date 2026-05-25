@@ -8,14 +8,53 @@
                 "id": "btn1_1",
                 "label": "Camas",
                 "furniture": [
-                    "/assets/furniture/Camas/Cama_1.png",
-                    "/assets/furniture/Camas/Cama_2.png",
-                    "/assets/furniture/Camas/Cama_3.png",
-                    "/assets/furniture/Camas/Cama_4.png",
-                    "/assets/furniture/Camas/Cama_5.png",
-                    "/assets/furniture/Camas/Cama_6.png",
-                    "/assets/furniture/Camas/Cama_7.png",
-                    "/assets/furniture/Camas/Cama_8.png"
+                    {
+                        "src": "/assets/furniture/Camas/Cama_1.png",
+                        "width": 2,
+                        "height": 1
+                    },
+                    
+                    {
+                        "src": "/assets/furniture/Camas/Cama_2.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_3.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_4.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_5.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_6.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_7.png",
+                        "width": 2,
+                        "height": 1
+                    },
+
+                    {
+                        "src": "/assets/furniture/Camas/Cama_8.png",
+                        "width": 2,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -23,12 +62,41 @@
                 "id": "btn1_2",
                 "label": "Alfombras",
                 "furniture": [
-                    "/assets/furniture/Alfombras/Alfombra_1.png",
-                    "/assets/furniture/Alfombras/Alfombra_2.png",
-                    "/assets/furniture/Alfombras/Alfombra_3.png",
-                    "/assets/furniture/Alfombras/Alfombra_4.png",
-                    "/assets/furniture/Alfombras/Alfombra_5.png",
-                    "/assets/furniture/Alfombras/Alfombra_6.png"
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_1.png",
+                        "width": 4,
+                        "height": 3
+                    },
+                    
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_2.png",
+                        "width": 4,
+                        "height": 3
+                    },
+
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_3.png",
+                        "width": 4,
+                        "height": 3
+                    },
+
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_4.png",
+                        "width": 4,
+                        "height": 3
+                    },
+
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_5.png",
+                        "width": 4,
+                        "height": 3
+                    },
+
+                    {
+                        "src": "/assets/furniture/Alfombras/Alfombra_6.png",
+                        "width": 4,
+                        "height": 3
+                    }
                 ]
             },
 
@@ -36,10 +104,26 @@
                 "id": "btn1_3",
                 "label": "Cortinas",
                 "furniture": [
-                    "/assets/furniture/Cortinas/Cortina_1.png",
-                    "/assets/furniture/Cortinas/Cortina_2.png",
-                    "/assets/furniture/Cortinas/Cortina_3.png",
-                    "/assets/furniture/Cortinas/Cortina_4.png"
+                    {
+                        "src": "/assets/furniture/Cortinas/Cortina_1.png",
+                        "width": 2,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cortinas/Cortina_2.png",
+                        "width": 2,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cortinas/Cortina_3.png",
+                        "width": 2,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cortinas/Cortina_4.png",
+                        "width": 2,
+                        "height": 3
+                    }
                 ]
             },
 
@@ -47,10 +131,26 @@
                 "id": "btn1_4",
                 "label": "Relojes",
                 "furniture": [
-                    "/assets/furniture/Relojes/Reloj_1.png",
-                    "/assets/furniture/Relojes/Reloj_2.png",
-                    "/assets/furniture/Relojes/Reloj_3.png",
-                    "/assets/furniture/Relojes/Reloj_4.png"
+                    {
+                        "src": "/assets/furniture/Relojes/Reloj_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Relojes/Reloj_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Relojes/Reloj_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Relojes/Reloj_4.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             }
         ]
@@ -65,16 +165,56 @@
                 "id": "btn2_1",
                 "label": "Mesas",
                 "furniture": [
-                    "/assets/furniture/Mesas/Mesa_1.png",
-                    "/assets/furniture/Mesas/Mesa_2.png",
-                    "/assets/furniture/Mesas/Mesa_3.png",
-                    "/assets/furniture/Mesas/Mesa_4.png",
-                    "/assets/furniture/Mesas/Mesa_5.png",
-                    "/assets/furniture/Mesas/Mesa_6.png",
-                    "/assets/furniture/Mesas/Mesa_7.png",
-                    "/assets/furniture/Mesas/Mesa_8.png",
-                    "/assets/furniture/Mesas/Mesa_9.png",
-                    "/assets/furniture/Mesas/Mesa_10.png"
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_5.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_6.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_8.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_9.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Mesas/Mesa_10.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -82,16 +222,56 @@
                 "id": "btn2_2",
                 "label": "Sillones",
                 "furniture": [
-                    "/assets/furniture/Sillones/Sillon_1.png",
-                    "/assets/furniture/Sillones/Sillon_2.png",
-                    "/assets/furniture/Sillones/Sillon_3.png",
-                    "/assets/furniture/Sillones/Sillon_4.png",
-                    "/assets/furniture/Sillones/Sillon_5.png",
-                    "/assets/furniture/Sillones/Sillon_6.png",
-                    "/assets/furniture/Sillones/Sillon_7.png",
-                    "/assets/furniture/Sillones/Sillon_8.png",
-                    "/assets/furniture/Sillones/Sillon_9.png",
-                    "/assets/furniture/Sillones/Sillon_10.png"
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_1.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_2.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_3.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_4.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_5.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_6.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_8.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_9.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillones/Sillon_10.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -99,14 +279,46 @@
                 "id": "btn2_3",
                 "label": "Sillas",
                 "furniture": [
-                    "/assets/furniture/Sillas/Silla_1.png",
-                    "/assets/furniture/Sillas/Silla_2.png",
-                    "/assets/furniture/Sillas/Silla_3.png",
-                    "/assets/furniture/Sillas/Silla_4.png",
-                    "/assets/furniture/Sillas/Silla_5.png",
-                    "/assets/furniture/Sillas/Silla_6.png",
-                    "/assets/furniture/Sillas/Silla_7.png",
-                    "/assets/furniture/Sillas/Silla_8.png"
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_5.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_6.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Sillas/Silla_8.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -114,34 +326,146 @@
                 "id": "btn2_4",
                 "label": "Cajoneras",
                 "furniture": [
-                    "/assets/furniture/Cajoneras/Cajonera_1A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_1B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_1C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_1D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_2A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_2B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_2C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_2D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_3A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_3B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_3C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_3D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_4A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_4B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_4C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_4D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_5A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_5B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_5C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_5D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_6A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_6B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_6C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_6D.png",
-                    "/assets/furniture/Cajoneras/Cajonera_7A.png",
-                    "/assets/furniture/Cajoneras/Cajonera_7B.png",
-                    "/assets/furniture/Cajoneras/Cajonera_7C.png",
-                    "/assets/furniture/Cajoneras/Cajonera_7D.png"
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_1A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_1B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_1C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_1D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_2A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_2B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_2C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_2D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_3A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_3B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_3C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_3D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_4A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_4B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_4C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_4D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_5A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_5B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_5C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_5D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_6A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_6B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_6C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_6D.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_7A.png",
+                        "width": 1,
+                        "height": 3
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_7B.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_7C.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cajoneras/Cajonera_7D.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -149,12 +473,36 @@
                 "id": "btn2_5",
                 "label": "Escritorios",
                 "furniture": [
-                    "/assets/furniture/Escritorios/Escritorio_1.png",
-                    "/assets/furniture/Escritorios/Escritorio_2.png",
-                    "/assets/furniture/Escritorios/Escritorio_3.png",
-                    "/assets/furniture/Escritorios/Escritorio_4.png",
-                    "/assets/furniture/Escritorios/Escritorio_5.png",
-                    "/assets/furniture/Escritorios/Escritorio_6.png"
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_1.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_2.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_3.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_4.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_5.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Escritorios/Escritorio_6.png",
+                        "width": 3,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -162,10 +510,26 @@
                 "id": "btn2_6",
                 "label": "Estantes",
                 "furniture": [
-                    "/assets/furniture/Estantes/Estante_1.png",
-                    "/assets/furniture/Estantes/Estante_2.png",
-                    "/assets/furniture/Estantes/Estante_3.png",
-                    "/assets/furniture/Estantes/Estante_4.png"
+                    {
+                        "src": "/assets/furniture/Estantes/Estante_1.png",
+                        "width": 2,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Estantes/Estante_2.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Estantes/Estante_3.png",
+                        "width": 3,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Estantes/Estante_4.png",
+                        "width": 3,
+                        "height": 1
+                    }
                 ]
             }
         ]
@@ -181,14 +545,46 @@
                 "id": "btn3_1",
                 "label": "Plantas",
                 "furniture": [
-                    "/assets/furniture/Plantas/Planta_1.png",
-                    "/assets/furniture/Plantas/Planta_2.png",
-                    "/assets/furniture/Plantas/Planta_3.png",
-                    "/assets/furniture/Plantas/Planta_4.png",
-                    "/assets/furniture/Plantas/Planta_5.png",
-                    "/assets/furniture/Plantas/Planta_6.png",
-                    "/assets/furniture/Plantas/Planta_7.png",
-                    "/assets/furniture/Plantas/Planta_8.png"
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_5.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_6.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Plantas/Planta_8.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -196,31 +592,103 @@
                 "id": "btn3_2",
                 "label": "Cuadros",
                 "furniture": [
-                    "/assets/furniture/Cuadros/Cuadro_1.png",
-                    "/assets/furniture/Cuadros/Cuadro_2.png",
-                    "/assets/furniture/Cuadros/Cuadro_3.png",
-                    "/assets/furniture/Cuadros/Cuadro_4.png",
-                    "/assets/furniture/Cuadros/Cuadro_5.png",
-                    "/assets/furniture/Cuadros/Cuadro_6.png",
-                    "/assets/furniture/Cuadros/Cuadro_7.png",
-                    "/assets/furniture/Cuadros/Cuadro_8.png",
-                    "/assets/furniture/Cuadros/Cuadro_9.png",
-                    "/assets/furniture/Cuadros/Cuadro_10.png",
-                    "/assets/furniture/Cuadros/Cuadro_11.png",
-                    "/assets/furniture/Cuadros/Cuadro_12.png",
-                    "/assets/furniture/Cuadros/Cuadro_13.png"
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_1.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_2.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_3.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_4.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_5.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_6.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_8.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_9.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_10.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_11.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_12.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Cuadros/Cuadro_13.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
             {
                 "id": "btn3_3",
-                "label": "Lamparas",
+                "label": "Lámparas",
                 "furniture": [
-                    "/assets/furniture/Lamparas/Lampara_1.png",
-                    "/assets/furniture/Lamparas/Lampara_2.png",
-                    "/assets/furniture/Lamparas/Lampara_3.png",
-                    "/assets/furniture/Lamparas/Lampara_4.png",
-                    "/assets/furniture/Lamparas/Lampara_5.png"
+                    {
+                        "src": "/assets/furniture/Lamparas/Lampara_1.png",
+                        "width": 1,
+                        "height": 4
+                    },
+                    {
+                        "src": "/assets/furniture/Lamparas/Lampara_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Lamparas/Lampara_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Lamparas/Lampara_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Lamparas/Lampara_5.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -228,10 +696,26 @@
                 "id": "btn3_4",
                 "label": "Tazas",
                 "furniture": [
-                    "/assets/furniture/Tazas/Taza_1.png",
-                    "/assets/furniture/Tazas/Taza_2.png",
-                    "/assets/furniture/Tazas/Taza_3.png",
-                    "/assets/furniture/Tazas/Taza_4.png"
+                    {
+                        "src": "/assets/furniture/Tazas/Taza_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Tazas/Taza_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Tazas/Taza_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Tazas/Taza_4.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             }
         ]
@@ -246,7 +730,11 @@
                 "id": "btn4_1",
                 "label": "Televisores",
                 "furniture": [
-                    "/assets/furniture/Television/Television.png"
+                    {
+                        "src": "/assets/furniture/Television/Television.png",
+                        "width": 4,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -254,8 +742,16 @@
                 "id": "btn4_2",
                 "label": "Laptops",
                 "furniture": [
-                    "/assets/furniture/Laptops/Laptop_1.png",
-                    "/assets/furniture/Laptops/Laptop_2.png"
+                    {
+                        "src": "/assets/furniture/Laptops/Laptop_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Laptops/Laptop_2.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -263,14 +759,46 @@
                 "id": "btn4_3",
                 "label": "Libros",
                 "furniture": [
-                    "/assets/furniture/Libros/Libros_1.png",
-                    "/assets/furniture/Libros/Libros_2.png",
-                    "/assets/furniture/Libros/Libros_3.png",
-                    "/assets/furniture/Libros/Libros_4.png",
-                    "/assets/furniture/Libros/Libros_5.png",
-                    "/assets/furniture/Libros/Libros_6.png",
-                    "/assets/furniture/Libros/Libros_7.png",
-                    "/assets/furniture/Libros/Libros_8.png"
+                    {
+                        "src": "/assets/furniture/Libros/Libros_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_5.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_6.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_7.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Libros/Libros_8.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             }
         ]
@@ -286,11 +814,31 @@
                 "id": "btn5_1",
                 "label": "Peluches",
                 "furniture": [
-                    "/assets/furniture/Peluches/Peluche_1.png",
-                    "/assets/furniture/Peluches/Peluche_2.png",
-                    "/assets/furniture/Peluches/Peluche_3.png",
-                    "/assets/furniture/Peluches/Peluche_4.png",
-                    "/assets/furniture/Peluches/Peluche_5.png"
+                    {
+                        "src": "/assets/furniture/Peluches/Peluche_1.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Peluches/Peluche_2.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Peluches/Peluche_3.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Peluches/Peluche_4.png",
+                        "width": 1,
+                        "height": 1
+                    },
+                    {
+                        "src": "/assets/furniture/Peluches/Peluche_5.png",
+                        "width": 1,
+                        "height": 1
+                    }
                 ]
             },
 
@@ -298,8 +846,16 @@
                 "id": "btn5_2",
                 "label": "Mascotas",
                 "furniture": [
-                    "/assets/furniture/Mascotas/Mascota_1.png",
-                    "/assets/furniture/Mascotas/Mascota_2.png"
+                    {
+                        "src": "/assets/furniture/Mascotas/Mascota_1.png",
+                        "width": 1,
+                        "height": 2
+                    },
+                    {
+                        "src": "/assets/furniture/Mascotas/Mascota_2.png",
+                        "width": 2,
+                        "height": 1
+                    }
                 ]
             }
         ]
