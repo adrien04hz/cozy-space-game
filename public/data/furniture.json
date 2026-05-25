@@ -164,36 +164,36 @@
                         "src": "/assets/furniture/Cortinas/Cortina_1.png",
                         "width": 2,
                         "height": 1,
-                        "offsetX": -55,
-                        "offsetY": -165,
-                        "offsetXFlipped": -80,
+                        "offsetX": -35,
+                        "offsetY": -195,
+                        "offsetXFlipped": -100,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Cortinas/Cortina_2.png",
                         "width": 2,
                         "height": 1,
-                        "offsetX": -55,
-                        "offsetY": -165,
-                        "offsetXFlipped": -80,
+                        "offsetX": -35,
+                        "offsetY": -195,
+                        "offsetXFlipped": -100,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Cortinas/Cortina_3.png",
                         "width": 2,
                         "height": 1,
-                        "offsetX": -55,
-                        "offsetY": -165,
-                        "offsetXFlipped": -80,
+                        "offsetX": -35,
+                        "offsetY": -195,
+                        "offsetXFlipped": -100,
                         "placementType": "free"
                     },
                     {
                         "src": "/assets/furniture/Cortinas/Cortina_4.png",
                         "width": 2,
                         "height": 1,
-                        "offsetX": -55,
-                        "offsetY": -165,
-                        "offsetXFlipped": -80,
+                        "offsetX": -35,
+                        "offsetY": -195,
+                        "offsetXFlipped": -100,
                         "placementType": "free"
                     }
                 ]
