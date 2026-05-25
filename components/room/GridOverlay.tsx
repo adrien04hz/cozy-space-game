@@ -41,7 +41,7 @@ export default function GridOverlay({
             ? placingFurniture?.height
             : placingFurniture?.width
 
-    const footprintTiles = hoveredCoords && placingFurniture && placingFurniture.placementType === "grid"
+    const footprintTiles = hoveredCoords && placingFurniture
         ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth ?? 1, furnitureHeight ?? 1)
         : [];
 
@@ -73,6 +73,12 @@ export default function GridOverlay({
                 if (
                     furniture.id ===
                     editingFurnitureId
+                )
+                    return false;
+
+                if (
+                    furniture.placementType
+                    === "free"
                 )
                     return false;
 
@@ -204,18 +210,6 @@ export default function GridOverlay({
                 localY
             );
 
-            if (
-                placingFurniture?.placementType
-                === "free"
-            ) {
-
-                setHoveredTile(
-                    `${y}-${x}`
-                );
-
-                return;
-            }
-
         if (
             x >= 0 &&
             y >= 0 &&
@@ -332,7 +326,7 @@ export default function GridOverlay({
                 >
 
                     {
-                        placingFurniture && placingFurniture.placementType === "grid" && (
+                        placingFurniture &&  (
                             <motion.div
                                 initial={{
                                     opacity: 0
