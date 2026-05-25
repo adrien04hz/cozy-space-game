@@ -4,6 +4,8 @@ import Tile from "./Tile";
 import Furniture from "../furniture/Furniture";
 import { isoToScreen, screenToIso } from "@/lib/isometric";
 import { getFurnitureTiles } from "@/lib/furniture";
+import Image from "next/image";
+import { Constants as C } from "@/utils/constants";
 
 const GRID_SIZE = 6;
 
@@ -275,6 +277,7 @@ export default function GridOverlay({
                     {
                         hoveredCoords && 
                         placingFurniture && (
+                            <>
                             <Furniture
                                 src={placingFurniture}
                                 gridX={hoveredCoords[1]}
@@ -283,6 +286,71 @@ export default function GridOverlay({
                                 isFlipped={isFlipped}
                                 worldScale={worldScale}
                             />
+
+
+                            <div
+                                className="
+                                    absolute
+                                    z-999
+
+                                    flex
+                                    flex-col
+                                    gap-2
+                                    border
+                                "
+                                style={{
+                                    left:
+                                        isoToScreen(
+                                            hoveredCoords[1],
+                                            hoveredCoords[0]
+                                        ).screenX + 120,
+
+                                    top:
+                                        isoToScreen(
+                                            hoveredCoords[1],
+                                            hoveredCoords[0]
+                                        ).screenY - 100,
+                                }}
+                            >
+
+                                {/* Confirm */}
+                                <button className="rounded-full h-10 w-10 overflow-hidden"
+                                    style={{
+                                        background: C.BTN_CHECK
+                                    }}
+
+                                    onClick={confirmPlacement}
+                                >
+                                    <Image 
+                                    alt="Icono"
+                                    src={"/assets/btnIcons/check.png"}
+                                    width={512}
+                                    height={512}
+                                    className="object-contain w-full h-full scale-150"
+                                    />
+                                </button>
+
+                                {/* Rotate */}
+                                <button className="rounded-full h-10 w-10 overflow-hidden"
+                                    style={{
+                                    background: C.BTN_ROTATE
+                                    }}
+
+                                    onClick={() =>
+                                        setIsFlipped((prev) => !prev)
+                                    }
+                                >
+                                    <Image 
+                                    alt="Icono"
+                                    src={"/assets/btnIcons/rotate.png"}
+                                    width={512}
+                                    height={512}
+                                    className="object-contain w-full h-full scale-70"
+                                    />
+                                </button>
+
+                            </div>
+                            </>
                         )
                     }
 

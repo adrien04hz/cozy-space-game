@@ -15,7 +15,7 @@ export const Constants = {
     APP_BAR_BG: "#FFF8F1",
     APP_BAR_BORDER: "#F2EAE2",
     MAIN_BG: "#FFF8F1",
-    BTN_CHECK: "#CFE0B8",
+    BTN_CHECK: "#B6E874",
     BTN_ROTATE: "#CAC0B4",
     BTN_DELETE: "#B65A5A",
 };
