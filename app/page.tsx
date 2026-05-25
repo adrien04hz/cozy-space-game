@@ -7,6 +7,7 @@ import { Furniture, FurnitureItem } from "@/types/furniture";
 import { Constants as C } from "@/utils/constants";
 import Image from "next/image";
 import { BtnPanel } from "@/components/panel/BtnPanel";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 interface Room {
   id: number;
@@ -48,6 +49,89 @@ export default function Home() {
 
   return (
   <>
+
+    <div
+        className="
+            absolute
+            top-17
+
+            w-full
+            h-12
+
+            z-9999
+
+            flex
+            justify-between
+            items-center
+
+            px-4
+        "
+    >
+
+        {/* Left */}
+        <button
+            className="
+                w-8
+                h-8
+
+                rounded-full
+
+                flex
+                items-center
+                justify-center
+
+                backdrop-blur-md
+            "
+
+            style={{
+                background: C.PANEL_BTN_INACTIVE
+            }}
+
+            onClick={() =>
+                setSelectedRoom((prev) =>
+
+                    prev <= 0
+                        ? rooms!.length - 1
+                        : prev - 1
+                )
+            }
+        >
+            <ChevronLeft size={20}/>
+        </button>
+
+
+        {/* Right */}
+        <button
+            className="
+                w-8
+                h-8
+
+                rounded-full
+
+                flex
+                items-center
+                justify-center
+
+                backdrop-blur-md
+            "
+
+            style={{
+                background: C.PANEL_BTN_INACTIVE
+            }}
+
+            onClick={() =>
+                setSelectedRoom((prev) =>
+
+                    prev >= rooms!.length - 1
+                        ? 0
+                        : prev + 1
+                )
+            }
+        >
+            <ChevronRight size={20}/>
+        </button>
+
+    </div>
     <AppBar/>
 
     <main 
