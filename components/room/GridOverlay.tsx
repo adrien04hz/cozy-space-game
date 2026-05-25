@@ -7,6 +7,7 @@ import { getFurnitureTiles } from "@/lib/furniture";
 import Image from "next/image";
 import { Constants as C } from "@/utils/constants";
 import { FurnitureItem } from "@/types/furniture";
+import { motion } from "framer-motion";
 
 const GRID_SIZE = 6;
 
@@ -287,8 +288,29 @@ export default function GridOverlay({
                     }}
                     onPointerMove={handlePointerMove}
                 >
+                    
                     {
-                        placingFurniture && tiles
+                        placingFurniture && (
+                            <motion.div
+                                initial={{
+                                    opacity: 0
+                                }}
+
+                                animate={{
+                                    opacity: 1
+                                }}
+
+                                exit={{
+                                    opacity: 0
+                                }}
+
+                                transition={{
+                                    duration: 0.2
+                                }}
+                            >
+                                {tiles}
+                            </motion.div>
+                        )
                     }
 
                     {
@@ -415,6 +437,10 @@ export default function GridOverlay({
 
                                     setSelectedFurnitureId(
                                         furniture.id
+                                    );
+
+                                    setHoveredTile(
+                                        `${furniture.y}-${furniture.x}`
                                     );
 
                                     setPlacingFurniture({
