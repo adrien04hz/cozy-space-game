@@ -13,6 +13,8 @@ type FurnitureProps = {
     selected?: boolean;
     worldScale: number;
     src: string | null;
+    offsetX?: number;
+    offsetY?: number;
 };
 
 export default function Furniture({
@@ -23,7 +25,9 @@ export default function Furniture({
     interactive,
     onClick,
     selected,
-    src
+    src,
+    offsetX,
+    offsetY,
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -45,18 +49,10 @@ export default function Furniture({
             }}
         >
             <div
-                className={`
-                    ${isFlipped 
-                        ? "translate-x-[-52%] md:translate-x-[-42.2%]"
-                        : "translate-x-[-28%] md:translate-x-[-26.5%]"
-                    }
-                    
-                    translate-y-[-83%]
-                    md:translate-y-[-82%]
-                `}
-
                 style={{
                     transform: `
+                        translateX(${offsetX ?? -30}px)
+                        translateY(${offsetY ?? -88}px)
                         scaleX(${isFlipped ? -1 : 1})
                     `,
                 }}
