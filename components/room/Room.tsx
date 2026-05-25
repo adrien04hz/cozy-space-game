@@ -8,9 +8,11 @@ import { FurnitureItem } from "@/types/furniture";
 export default function Room({
     placingFurniture,
     setPlacingFurniture,
+    roomSrc,
 } : {
     placingFurniture: FurnitureItem | null;
     setPlacingFurniture: (placing: FurnitureItem | null) => void;
+    roomSrc: string;
 }) {
     const roomRef = useRef<HTMLDivElement>(null);
     const [worldScale, setWorldScale] = useState(1);
@@ -63,7 +65,7 @@ export default function Room({
                 "
             >
                 <Image
-                    src="/assets/rooms/Cuarto_3.png"
+                    src={roomSrc}
                     alt="Room"
                     className="pixel-art object-contain"
                     priority

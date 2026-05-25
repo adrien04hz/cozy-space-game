@@ -8,14 +8,23 @@ import { Constants as C } from "@/utils/constants";
 import Image from "next/image";
 import { BtnPanel } from "@/components/panel/BtnPanel";
 
+interface Room {
+  id: number;
+  name: string;
+  src: string;
+}
+
 export default function Home() {
   const [furnitureData, setFurnitureData] = useState<Furniture[] | null>(null);
+  const [rooms, setRooms] = useState<Room[] | null>(null);
   const debug = true;
 
   const [selectedId, setSelectedId] = useState<number>(1);
   const [selectedFurnitureId, setSelectedFurnitureId] = useState<number>(0);
 
   const [placingFurniture, setPlacingFurniture] = useState<FurnitureItem | null>(null);
+
+  const [selectedRoom, setSelectedRoom] = useState(0);
 
   const selectId = (id:number) => {
     setSelectedId(id);
@@ -28,6 +37,12 @@ export default function Home() {
           .then((res) => res.json())
           .then((data) => {
               setFurnitureData(data);
+          });
+
+      fetch("/data/rooms.json")
+          .then((res) => res.json())
+          .then((data) => {
+              setRooms(data);
           });
   }, []);
 
@@ -57,6 +72,7 @@ export default function Home() {
       <Room
         placingFurniture={placingFurniture}
         setPlacingFurniture={setPlacingFurniture}
+        roomSrc={rooms ? rooms[selectedRoom].src : "/assets/rooms/Cuarto_3.png"}
       />
 
       {debug && (      
