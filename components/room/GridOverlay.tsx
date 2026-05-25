@@ -6,6 +6,7 @@ import { isoToScreen, screenToIso } from "@/lib/isometric";
 import { getFurnitureTiles } from "@/lib/furniture";
 import Image from "next/image";
 import { Constants as C } from "@/utils/constants";
+import { FurnitureItem } from "@/types/furniture";
 
 const GRID_SIZE = 6;
 
@@ -18,8 +19,8 @@ export default function GridOverlay({
     setPlacingFurniture,
 } : {
     worldScale: number,
-    placingFurniture: string | null;
-    setPlacingFurniture: (placing : string | null) => void
+    placingFurniture: FurnitureItem | null;
+    setPlacingFurniture: (placing : FurnitureItem | null) => void
 }) {
     const tiles = [];
     const [hoveredTile, setHoveredTile] = useState<string | null>(null);
@@ -27,11 +28,18 @@ export default function GridOverlay({
     const [isFlipped, setIsFlipped] = useState(false);
     const [selectedFurnitureId, setSelectedFurnitureId] = useState<string | null>(null);
 
-    const furnitureWidth = !isFlipped ? 2 : 1;
-    const furnitureHeight = !isFlipped ? 1 : 2;
+    const furnitureWidth =
+        !isFlipped
+            ? placingFurniture?.width
+            : placingFurniture?.height
+
+    const furnitureHeight =
+        !isFlipped
+            ? placingFurniture?.height
+            : placingFurniture?.width
 
     const footprintTiles = hoveredCoords && placingFurniture
-        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth, furnitureHeight)
+        ? getFurnitureTiles(hoveredCoords[1], hoveredCoords[0], furnitureWidth ?? 1, furnitureHeight ?? 1)
         : [];
 
     const [placedFurniture, setPlacedFurniture] = useState<{
@@ -53,8 +61,8 @@ export default function GridOverlay({
             getFurnitureTiles(
                 startX,
                 startY,
-                furnitureWidth,
-                furnitureHeight
+                furnitureWidth ?? 1,
+                furnitureHeight ?? 1
             );
 
         return tiles.every((tile) => {
@@ -140,10 +148,10 @@ export default function GridOverlay({
 
                 isFlipped,
 
-                width: furnitureWidth,
-                height: furnitureHeight,
+                width: furnitureWidth ?? 1,
+                height: furnitureHeight ?? 1,
 
-                src: placingFurniture,
+                src: placingFurniture.src,
             },
         ]);
 
@@ -279,7 +287,7 @@ export default function GridOverlay({
                         placingFurniture && (
                             <>
                             <Furniture
-                                src={placingFurniture}
+                                src={placingFurniture?.src}
                                 gridX={hoveredCoords[1]}
                                 gridY={hoveredCoords[0]}
                                 preview
