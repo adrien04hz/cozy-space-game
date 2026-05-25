@@ -204,6 +204,18 @@ export default function GridOverlay({
                 localY
             );
 
+            if (
+                placingFurniture?.placementType
+                === "free"
+            ) {
+
+                setHoveredTile(
+                    `${y}-${x}`
+                );
+
+                return;
+            }
+
         if (
             x >= 0 &&
             y >= 0 &&

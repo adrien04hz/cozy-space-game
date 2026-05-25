@@ -16,6 +16,7 @@ type FurnitureProps = {
     offsetX?: number;
     offsetY?: number;
     offsetXFlipped?: number;
+    freeOffsetY?: number;
 };
 
 export default function Furniture({
@@ -29,7 +30,8 @@ export default function Furniture({
     src,
     offsetX,
     offsetY,
-    offsetXFlipped
+    offsetXFlipped,
+    freeOffsetY
 }: FurnitureProps) {
 
     const { screenX, screenY } = isoToScreen(gridX, gridY);
@@ -58,7 +60,11 @@ export default function Furniture({
                                 ? offsetXFlipped ?? offsetX ?? -30
                                 : offsetX ?? -30
                         }px)
-                        translateY(${offsetY ?? -88}px)
+                        translateY(${
+                            (offsetY ?? -88)
+                            +
+                            (freeOffsetY ?? 0)
+                        }px)
                         scaleX(${isFlipped ? -1 : 1})
                     `,
                 }}
